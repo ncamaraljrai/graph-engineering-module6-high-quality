@@ -1,0 +1,29 @@
+{
+  "measurement_status": "OFFLINE_TOOL_DEMO",
+  "case_id": "item-002",
+  "tool_call": {
+    "name": "run_linter",
+    "arguments": {
+      "profile": "all"
+    },
+    "result": {
+      "findings": [
+        {
+          "line": 1,
+          "category": "mutable_default",
+          "severity": "medium",
+          "message": "mutable default argument persists across calls"
+        }
+      ],
+      "parse_error": null
+    },
+    "confirmation": {
+      "accepted": true,
+      "verdict": "accept",
+      "reason": "non-empty linter findings validated"
+    },
+    "latency_ms": 0.0946119998843642
+  },
+  "draft": "{\"findings\": [{\"line\": 1, \"category\": \"mutable_default\", \"severity\": \"medium\", \"rationale\": \"mutable default argument persists across calls\"}]}",
+  "score": 1.0
+}

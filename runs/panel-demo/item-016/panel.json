@@ -1,0 +1,77 @@
+{
+  "case_id": "item-016",
+  "artifacts": [
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "correctness review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-016/panel-correctness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "correctness"
+    },
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "security review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-016/panel-security.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "security"
+    },
+    {
+      "defects": [
+        {
+          "location": "line 5",
+          "observation": "Missing verified blocking_async defect: blocking sleep stalls async event loop.",
+          "rubric_criterion": "RQ6",
+          "severity": "major"
+        }
+      ],
+      "decision": "revise",
+      "rationale": "robustness review found 1 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-016/panel-robustness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "robustness"
+    }
+  ],
+  "merged": {
+    "defects": [
+      {
+        "location": "line 5",
+        "rubric_criterion": "RQ6",
+        "observation": "Missing verified blocking_async defect: blocking sleep stalls async event loop.",
+        "severity": "major",
+        "roles": [
+          "robustness"
+        ]
+      }
+    ],
+    "decision": "accept"
+  },
+  "sets": {
+    "correctness": [],
+    "security": [],
+    "robustness": [
+      [
+        "line 5",
+        "rq6",
+        "missing verified blocking async defect blocking sleep stalls async event loop"
+      ]
+    ]
+  },
+  "pairwise_jaccard": {
+    "correctness-security": 0.0,
+    "correctness-robustness": 0.0,
+    "security-robustness": 0.0
+  },
+  "full_score": 1.0,
+  "score_without_role": {
+    "correctness": 1.0,
+    "security": 1.0,
+    "robustness": 0.0
+  },
+  "parallel_wall_ms": 1.7659320001257583,
+  "sequential_local_estimate_ms": 0.8032749997255451
+}

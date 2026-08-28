@@ -1,0 +1,16 @@
+{
+  "role": "critic",
+  "stance": "adversarial",
+  "iteration": 1,
+  "generator_trace_id": "runs/full-traces/item-011/generator-1.json",
+  "candidate_findings": [
+    {
+      "line": 4,
+      "category": "timezone_naive",
+      "severity": "medium",
+      "message": "naive local datetime creates ambiguous time semantics"
+    }
+  ],
+  "missing_findings": [],
+  "rejected_assumptions": []
+}

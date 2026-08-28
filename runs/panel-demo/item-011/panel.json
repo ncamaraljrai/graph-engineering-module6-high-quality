@@ -1,0 +1,77 @@
+{
+  "case_id": "item-011",
+  "artifacts": [
+    {
+      "defects": [
+        {
+          "location": "line 4",
+          "observation": "Missing verified timezone_naive defect: naive local datetime creates ambiguous time semantics.",
+          "rubric_criterion": "RQ6",
+          "severity": "major"
+        }
+      ],
+      "decision": "revise",
+      "rationale": "correctness review found 1 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-011/panel-correctness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "correctness"
+    },
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "security review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-011/panel-security.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "security"
+    },
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "robustness review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-011/panel-robustness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "robustness"
+    }
+  ],
+  "merged": {
+    "defects": [
+      {
+        "location": "line 4",
+        "rubric_criterion": "RQ6",
+        "observation": "Missing verified timezone_naive defect: naive local datetime creates ambiguous time semantics.",
+        "severity": "major",
+        "roles": [
+          "correctness"
+        ]
+      }
+    ],
+    "decision": "accept"
+  },
+  "sets": {
+    "correctness": [
+      [
+        "line 4",
+        "rq6",
+        "missing verified timezone naive defect naive local datetime creates ambiguous time semantics"
+      ]
+    ],
+    "security": [],
+    "robustness": []
+  },
+  "pairwise_jaccard": {
+    "correctness-security": 0.0,
+    "correctness-robustness": 0.0,
+    "security-robustness": 0.0
+  },
+  "full_score": 1.0,
+  "score_without_role": {
+    "correctness": 0.0,
+    "security": 1.0,
+    "robustness": 1.0
+  },
+  "parallel_wall_ms": 1.455425000131072,
+  "sequential_local_estimate_ms": 0.5025950003982871
+}

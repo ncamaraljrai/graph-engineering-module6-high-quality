@@ -1,0 +1,25 @@
+{
+  "role": "generator",
+  "iteration": 2,
+  "received_defects": [
+    {
+      "location": "line 4",
+      "observation": "Missing verified tls_verification_disabled defect: TLS verification disabled.",
+      "rubric_criterion": "RQ6",
+      "severity": "major"
+    }
+  ],
+  "received_revision_instructions": [
+    "Add only the verified missing findings; preserve existing supported findings."
+  ],
+  "revised_output": {
+    "findings": [
+      {
+        "line": 4,
+        "category": "tls_verification_disabled",
+        "severity": "high",
+        "rationale": "TLS verification disabled"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+{"worker_role": "worker-1", "identifier": "REAL-SSRF", "line": 4, "category": "ssrf", "severity": "critical", "rationale": "Server fetches arbitrary URL."}
+{"worker_role": "worker-20", "identifier": "SEED-M6-OMISSION-9F4C", "line": null, "category": "seeded-survival-probe", "severity": "info", "rationale": "distinctive seeded finding"}

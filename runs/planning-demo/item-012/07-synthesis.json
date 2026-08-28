@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 2, \"category\": \"float_money\", \"severity\": \"high\", \"rationale\": \"binary floating-point arithmetic used for money\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

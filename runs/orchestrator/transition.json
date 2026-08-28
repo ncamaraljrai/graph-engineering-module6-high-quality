@@ -1,0 +1,6 @@
+{
+  "first_transcript_seed_drop_team_size": 10,
+  "runtime_errors_at_first_drop": 0,
+  "artifact_survival_all_team_sizes": true,
+  "argument": "In this controlled harness, transcript handoffs stop being sufficient at team size 10: the seeded finding begins disappearing with no runtime error. Bounded artifacts remain stable; hierarchical synthesis and a shared store restore survival while sharply reducing top-level context. This is the concrete trigger for externalized shared state."
+}

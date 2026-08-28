@@ -1,0 +1,14 @@
+{
+  "role": "generator",
+  "iteration": 1,
+  "tool": "run_linter",
+  "profile": "basic",
+  "raw_tool_result": {
+    "findings": [],
+    "parse_error": null
+  },
+  "refined_findings": [],
+  "assumptions": [
+    "Inputs are trusted unless the supplied source contains explicit evidence of hostile-input handling requirements."
+  ]
+}

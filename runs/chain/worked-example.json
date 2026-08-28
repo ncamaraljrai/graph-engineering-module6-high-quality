@@ -1,0 +1,88 @@
+{
+  "case_id": "item-005",
+  "input": {
+    "file_name": "users.py",
+    "code": "def find_user(conn, name):\n    sql = f\"SELECT * FROM users WHERE name = '{name}'\"\n    return conn.execute(sql).fetchall()"
+  },
+  "ungated_trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "users.py",
+        "line_count": 3,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def find_user(conn, name):"
+          },
+          {
+            "number": 2,
+            "text": "    sql = f\"SELECT * FROM users WHERE name = '{name}'\""
+          },
+          {
+            "number": 3,
+            "text": "    return conn.execute(sql).fetchall()"
+          }
+        ],
+        "source_sha256": "77b78d83a2989c7115db7c914d9a7aa54a2d625c8b542a5cde2b556df0f1d002"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "77b78d83a2989c7115db7c914d9a7aa54a2d625c8b542a5cde2b556df0f1d002",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              1
+            ],
+            "rationale": "Controlled plausible-but-incomplete risk classification."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": false,
+        "violations": [
+          "semantic: source has security cues at lines [2] but route omitted security"
+        ],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "77b78d83a2989c7115db7c914d9a7aa54a2d625c8b542a5cde2b556df0f1d002",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ],
+  "gate_complaint": [
+    [
+      "semantic: source has security cues at lines [2] but route omitted security"
+    ]
+  ],
+  "ungated_final_output": "{\"findings\": []}",
+  "ungated_score": 0.0,
+  "gated_final_output": "{\"findings\": [{\"line\": 2, \"category\": \"sql_injection\", \"severity\": \"critical\", \"rationale\": \"SQL query interpolates input\"}]}",
+  "gated_score": 1.0
+}

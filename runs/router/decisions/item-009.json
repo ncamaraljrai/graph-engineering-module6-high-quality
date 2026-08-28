@@ -1,0 +1,15 @@
+{
+  "case_id": "item-009",
+  "raw": {
+    "route": "standard",
+    "confidence": 0.76,
+    "rationale": "General defect signal is present but route confidence is low."
+  },
+  "executed": {
+    "route": "other",
+    "confidence": 0.76,
+    "rationale": "General defect signal is present but route confidence is low. Confidence 0.76 is below the 0.80 threshold; use explicit fallback."
+  },
+  "score": 1.0,
+  "relative_cost": 12.0
+}

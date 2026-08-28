@@ -1,0 +1,7 @@
+{
+  "valid": false,
+  "violations": [
+    "cycle: s1 -> s2 -> s1",
+    "forward_dependency: step s1 depends on s2, which appears later at position 3"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 4, \"category\": \"unsafe_deserialization\", \"severity\": \"critical\", \"rationale\": \"pickle deserialization can execute code\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

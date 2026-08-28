@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+runs/baseline/run*/
+runs/setup/*.json
+runs/setup/*.md

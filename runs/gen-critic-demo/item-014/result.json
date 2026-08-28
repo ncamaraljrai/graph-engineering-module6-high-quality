@@ -1,0 +1,16 @@
+{
+  "case_id": "item-014",
+  "best_output": "{\"findings\": [{\"line\": 5, \"category\": \"authz_bypass\", \"severity\": \"critical\", \"rationale\": \"record is returned without authorization check\"}]}",
+  "best_score": 1.0,
+  "best_iteration": 2,
+  "iterations": 2,
+  "accept_at_1": false,
+  "blocking_defects_found": 1,
+  "assumptions_declared": 2,
+  "assumptions_rejected": 2,
+  "gate_failure_rate": 0.0,
+  "scores": [
+    0.0,
+    1.0
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "step": {
+    "id": "s3",
+    "description": "Produce the final machine-readable code review.",
+    "tool": null,
+    "depends_on": [
+      "s2"
+    ],
+    "produces": "review_json",
+    "success_criterion": "output parses as JSON with a findings array",
+    "requires": [
+      "verified_findings"
+    ]
+  },
+  "artifact": {
+    "step_id": "s3",
+    "status": "success",
+    "produced_name": "review_json",
+    "produced_value": "{\"findings\": [{\"line\": 4, \"category\": \"swallowed_exception\", \"severity\": \"medium\", \"rationale\": \"bare except hides unexpected failures\"}]}",
+    "summary": "Built final structured review.",
+    "success_criterion": "output parses as JSON with a findings array",
+    "criterion_met": true,
+    "tool_name": null,
+    "attempt": 1
+  },
+  "success_criterion_checked": true,
+  "remaining_task_budget": 24000
+}

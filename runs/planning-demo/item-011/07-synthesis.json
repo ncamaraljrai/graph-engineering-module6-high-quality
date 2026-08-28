@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 4, \"category\": \"timezone_naive\", \"severity\": \"medium\", \"rationale\": \"naive local datetime creates ambiguous time semantics\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

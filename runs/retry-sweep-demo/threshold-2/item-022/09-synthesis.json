@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 4, \"category\": \"ssrf\", \"severity\": \"critical\", \"rationale\": \"server fetches arbitrary supplied URL\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

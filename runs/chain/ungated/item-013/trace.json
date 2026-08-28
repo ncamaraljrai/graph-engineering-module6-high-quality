@@ -1,0 +1,115 @@
+{
+  "case_id": "item-013",
+  "mode": "ungated",
+  "output": "{\"findings\": [{\"line\": 2, \"category\": \"unbounded_retry\", \"severity\": \"high\", \"rationale\": \"retry loop has no bound/backoff\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 2,
+        "category": "unbounded_retry",
+        "severity": "high",
+        "rationale": "retry loop has no bound/backoff"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": true,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.4591640000626285,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "retry.py",
+        "line_count": 6,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def send(client, payload):"
+          },
+          {
+            "number": 2,
+            "text": "    while True:"
+          },
+          {
+            "number": 3,
+            "text": "        try:"
+          },
+          {
+            "number": 4,
+            "text": "            return client.post(payload)"
+          },
+          {
+            "number": 5,
+            "text": "        except TimeoutError:"
+          },
+          {
+            "number": 6,
+            "text": "            continue"
+          }
+        ],
+        "source_sha256": "e87d6945d5b353824130fe7fa4cd02391988f0080e76190c50ef3a13f2f30eb4"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "e87d6945d5b353824130fe7fa4cd02391988f0080e76190c50ef3a13f2f30eb4",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              1
+            ],
+            "rationale": "Controlled plausible-but-incomplete risk classification."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": false,
+        "violations": [
+          "semantic: source has robustness cues at lines [2] but route omitted robustness"
+        ],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "e87d6945d5b353824130fe7fa4cd02391988f0080e76190c50ef3a13f2f30eb4",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [
+          {
+            "line": 2,
+            "category": "unbounded_retry",
+            "severity": "high",
+            "rationale": "retry loop has no bound/backoff",
+            "source_area": "robustness"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

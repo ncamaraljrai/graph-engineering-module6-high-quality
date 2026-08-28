@@ -1,0 +1,8 @@
+{
+  "output": "{\"findings\": [], \"incomplete\": true, \"missing\": [\"s1 failed 2 time(s); dependent steps dropped: ['s2', 's3']\"], \"next_action\": \"Restore the failed evidence step or send this item for human review.\"}",
+  "missing": [
+    "s1 failed 2 time(s); dependent steps dropped: ['s2', 's3']"
+  ],
+  "explicitly_partial": true,
+  "remaining_task_budget": 24000
+}

@@ -1,0 +1,789 @@
+$ /opt/pyvenv/bin/python -m unittest discover -s tests -v
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+test_confirmation_rejects_garbage (test_module3_tools.ToolTests.test_confirmation_rejects_garbage) ... ok
+test_linter_finds_sql_injection (test_module3_tools.ToolTests.test_linter_finds_sql_injection) ... ok
+test_path_traversal_rejected (test_module3_tools.ToolTests.test_path_traversal_rejected) ... ok
+test_read_handle_has_no_write (test_module3_tools.ToolTests.test_read_handle_has_no_write) ... ok
+test_run_tests_confirmation_inspects_stderr_on_zero (test_module3_tools.ToolTests.test_run_tests_confirmation_inspects_stderr_on_zero) ... ok
+test_run_tests_executes_controlled_case (test_module3_tools.ToolTests.test_run_tests_executes_controlled_case) ... ok
+test_tool_schemas_are_strict_and_described (test_module3_tools.ToolTests.test_tool_schemas_are_strict_and_described) ... ok
+test_blocking_defect_forces_non_accept (test_multiagent_controls.MultiAgentContractTests.test_blocking_defect_forces_non_accept) ... ok
+test_generator_line_reference_gate (test_multiagent_controls.MultiAgentContractTests.test_generator_line_reference_gate) ... ok
+test_generator_requires_nontrivial_assumptions (test_multiagent_controls.MultiAgentContractTests.test_generator_requires_nontrivial_assumptions) ... ok
+test_jaccard (test_multiagent_controls.MultiAgentContractTests.test_jaccard) ... ok
+test_panel_merge_is_deterministic (test_multiagent_controls.MultiAgentContractTests.test_panel_merge_is_deterministic) ... ok
+test_cycle (test_plan_validator.PlanValidatorTests.test_cycle) ... ok
+test_dangling_dependency (test_plan_validator.PlanValidatorTests.test_dangling_dependency) ... ok
+test_forward_dependency (test_plan_validator.PlanValidatorTests.test_forward_dependency) ... ok
+test_step_bound (test_plan_validator.PlanValidatorTests.test_step_bound) ... ok
+test_topological_order (test_plan_validator.PlanValidatorTests.test_topological_order) ... ok
+test_unknown_tool (test_plan_validator.PlanValidatorTests.test_unknown_tool) ... ok
+test_unsatisfied_required_input (test_plan_validator.PlanValidatorTests.test_unsatisfied_required_input) ... ok
+test_vague_completion (test_plan_validator.PlanValidatorTests.test_vague_completion) ... ok
+test_valid_plan (test_plan_validator.PlanValidatorTests.test_valid_plan) ... ok
+test_artifacts_are_bounded (test_planner_controls.PlannerControlTests.test_artifacts_are_bounded) ... ok
+test_naive_repeats_successful_scope_step (test_planner_controls.PlannerControlTests.test_naive_repeats_successful_scope_step) ... ok
+test_one_strike_loses_transient_recovery (test_planner_controls.PlannerControlTests.test_one_strike_loses_transient_recovery) ... ok
+test_preserving_does_not_repeat_successful_scope_step (test_planner_controls.PlannerControlTests.test_preserving_does_not_repeat_successful_scope_step) ... ok
+test_two_strikes_escalates_persistent_failure (test_planner_controls.PlannerControlTests.test_two_strikes_escalates_persistent_failure) ... ok
+test_two_strikes_recovers_transient_failure (test_planner_controls.PlannerControlTests.test_two_strikes_recovers_transient_failure) ... ok
+test_bad_line_fails (test_reflection_controls.GateTests.test_bad_line_fails) ... ok
+test_blocking_forces_unsatisfactory (test_reflection_controls.GateTests.test_blocking_forces_unsatisfactory) ... ok
+test_duplicate_fails (test_reflection_controls.GateTests.test_duplicate_fails) ... ok
+test_valid_draft_passes (test_reflection_controls.GateTests.test_valid_draft_passes) ... ok
+test_false_positive (test_score.ScoreTests.test_false_positive) ... ok
+test_invalid_json_scores_zero (test_score.ScoreTests.test_invalid_json_scores_zero) ... ok
+test_one_missed (test_score.ScoreTests.test_one_missed) ... ok
+test_perfect (test_score.ScoreTests.test_perfect) ... ok
+test_parallel_tool_results_are_one_user_message (test_tool_loop_protocol.LoopTests.test_parallel_tool_results_are_one_user_message) ... ok
+test_pause_turn_is_resumed (test_tool_loop_protocol.LoopTests.test_pause_turn_is_resumed) ... ok
+test_artifact_mode_preserves_seed_at_20 (test_workflow_module6.WorkflowModule6Tests.test_artifact_mode_preserves_seed_at_20) ... ok
+test_gated_chain_rescues_omitted_security_area (test_workflow_module6.WorkflowModule6Tests.test_gated_chain_rescues_omitted_security_area) ... ok
+test_parse_gate_passes_valid_parse (test_workflow_module6.WorkflowModule6Tests.test_parse_gate_passes_valid_parse) ... ok
+test_router_has_other_fallback_for_low_confidence (test_workflow_module6.WorkflowModule6Tests.test_router_has_other_fallback_for_low_confidence) ... ok
+test_semantic_risk_gate_catches_controlled_omission (test_workflow_module6.WorkflowModule6Tests.test_semantic_risk_gate_catches_controlled_omission) ... ok
+test_transcript_mode_can_silently_drop_seed (test_workflow_module6.WorkflowModule6Tests.test_transcript_mode_can_silently_drop_seed) ... ok
+test_ungated_chain_allows_silent_late_failure (test_workflow_module6.WorkflowModule6Tests.test_ungated_chain_allows_silent_late_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.070s
+
+OK
+exit=0
+$ /opt/pyvenv/bin/python -m evals.workflow.run_chain_experiment
+{
+  "measurement_status": "OFFLINE_CONTROLLED_GATED_CHAIN",
+  "warning": "Four plausible risk-classification omissions are deliberately injected to measure visible-early vs silent-late behavior. Scores and gates are actual deterministic execution; cost units are relative, not USD.",
+  "n": 25,
+  "ungated": {
+    "mean_score": 0.8,
+    "items_gate_would_fire": 4,
+    "gate_firing_ids": [
+      "item-005",
+      "item-013",
+      "item-022",
+      "item-024"
+    ],
+    "confident_outputs_on_gate_items": 4,
+    "explicit_failures": 0,
+    "fallback_count": 0,
+    "mean_latency_ms_local": 0.44734308001352474,
+    "relative_cost_units": 75.0
+  },
+  "gated": {
+    "mean_score": 0.88,
+    "items_gate_would_fire": 4,
+    "gate_firing_ids": [
+      "item-005",
+      "item-013",
+      "item-022",
+      "item-024"
+    ],
+    "confident_outputs_on_gate_items": 4,
+    "explicit_failures": 0,
+    "fallback_count": 4,
+    "mean_latency_ms_local": 0.3281094400017537,
+    "relative_cost_units": 79.0
+  },
+  "silent_late_failures": 3,
+  "silent_late_failure_rate_full_set": 0.12,
+  "silent_late_failure_rate_among_gate_items": 0.75,
+  "silent_late_case_ids": [
+    "item-005",
+    "item-022",
+    "item-024"
+  ],
+  "items_rescued_by_fallback": 2,
+  "rescued_case_ids": [
+    "item-005",
+    "item-022"
+  ],
+  "worked_example": {
+    "case_id": "item-005",
+    "input": {
+      "file_name": "users.py",
+      "code": "def find_user(conn, name):\n    sql = f\"SELECT * FROM users WHERE name = '{name}'\"\n    return conn.execute(sql).fetchall()"
+    },
+    "ungated_trace": [
+      {
+        "stage": "parse_source",
+        "output": {
+          "file_name": "users.py",
+          "line_count": 3,
+          "lines": [
+            {
+              "number": 1,
+              "text": "def find_user(conn, name):"
+            },
+            {
+              "number": 2,
+              "text": "    sql = f\"SELECT * FROM users WHERE name = '{name}'\""
+            },
+            {
+              "number": 3,
+              "text": "    return conn.execute(sql).fetchall()"
+            }
+          ],
+          "source_sha256": "77b78d83a2989c7115db7c914d9a7aa54a2d625c8b542a5cde2b556df0f1d002"
+        },
+        "gate": {
+          "gate": "parse_to_risk",
+          "passed": true,
+          "violations": [],
+          "fallback": "retry_parse_with_specific_complaint"
+        }
+      },
+      {
+        "stage": "identify_risk_areas",
+        "output": {
+          "source_sha256": "77b78d83a2989c7115db7c914d9a7aa54a2d625c8b542a5cde2b556df0f1d002",
+          "areas": [
+            {
+              "id": "area-correctness",
+              "kind": "correctness",
+              "cue_lines": [
+                1
+              ],
+              "rationale": "Controlled plausible-but-incomplete risk classification."
+            }
+          ]
+        },
+        "gate": {
+          "gate": "risk_to_review",
+          "passed": false,
+          "violations": [
+            "semantic: source has security cues at lines [2] but route omitted security"
+          ],
+          "fallback": "escalate_to_broad_all_profile"
+        }
+      },
+      {
+        "stage": "review_areas",
+        "output": {
+          "source_sha256": "77b78d83a2989c7115db7c914d9a7aa54a2d625c8b542a5cde2b556df0f1d002",
+          "reviewed_area_ids": [
+            "area-correctness"
+          ],
+          "findings": [],
+          "status": "complete",
+          "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+        },
+        "gate": {
+          "gate": "review_to_rank",
+          "passed": true,
+          "violations": [],
+          "fallback": "degrade_explicitly_or_fail"
+        }
+      }
+    ],
+    "gate_complaint": [
+      [
+        "semantic: source has security cues at lines [2] but route omitted security"
+      ]
+    ],
+    "ungated_final_output": "{\"findings\": []}",
+    "ungated_score": 0.0,
+    "gated_final_output": "{\"findings\": [{\"line\": 2, \"category\": \"sql_injection\", \"severity\": \"critical\", \"rationale\": \"SQL query interpolates input\"}]}",
+    "gated_score": 1.0
+  },
+  "live_cost_usd": null,
+  "live_cache_read_input_tokens_by_stage": null
+}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+exit=0
+$ /opt/pyvenv/bin/python -m evals.workflow.run_router_experiment
+{
+  "measurement_status": "OFFLINE_CALIBRATED_ROUTER_DEMO",
+  "warning": "Calibration uses deterministic route outputs and relative cost units. The offline scorer has zero run variance, so the offline noise floor for route selection is 0.0. This is not the live Module 1 noise floor.",
+  "global_threshold": 0.8,
+  "per_route_thresholds": {
+    "simple": 0.85,
+    "standard": 0.8,
+    "complex": 0.72,
+    "other": 0.0
+  },
+  "asymmetry_justification": "False-simple can silently omit security/complex defects, so simple requires high confidence. False-complex mainly spends extra cost, so complex entry is deliberately more permissive for cross-step cues.",
+  "cross_product_ids": [
+    "item-001",
+    "item-005",
+    "item-009",
+    "item-010",
+    "item-014",
+    "item-016",
+    "item-019",
+    "item-021",
+    "item-022",
+    "item-025"
+  ],
+  "calibration": [
+    {
+      "bucket": "0.5-0.7",
+      "n": 0,
+      "actual_accuracy": null
+    },
+    {
+      "bucket": "0.7-0.8",
+      "n": 2,
+      "actual_accuracy": 0.0
+    },
+    {
+      "bucket": "0.8-0.9",
+      "n": 0,
+      "actual_accuracy": null
+    },
+    {
+      "bucket": "0.9-1.0",
+      "n": 8,
+      "actual_accuracy": 1.0
+    }
+  ],
+  "routing_error_distribution": {
+    "over_routing": 2,
+    "under_routing": 0,
+    "correct": 8
+  },
+  "threshold_recommendation": "Keep 0.80 globally, require 0.85 for simple, and allow 0.72 for complex cross-step cues. Low-confidence standard cases go to other; live confidence must be recalibrated from actual route accuracy.",
+  "full_set_comparison": {
+    "cheapest": {
+      "mean_score": 0.56,
+      "total_relative_cost_units": 25.0,
+      "mean_relative_cost_units": 1.0,
+      "mean_latency_ms_local": 0.16630328001156158
+    },
+    "expensive": {
+      "mean_score": 1.0,
+      "total_relative_cost_units": 300.0,
+      "mean_relative_cost_units": 12.0,
+      "mean_latency_ms_local": 0.8929691999901479
+    },
+    "routed": {
+      "mean_score": 1.0,
+      "total_relative_cost_units": 145.0,
+      "mean_relative_cost_units": 5.8,
+      "mean_latency_ms_local": 0.44640676000199164
+    }
+  },
+  "route_distribution": {
+    "simple": 7,
+    "standard": 8,
+    "complex": 3,
+    "other": 7
+  },
+  "live_cost_usd": null,
+  "live_model_confidence_calibration": null
+}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+exit=0
+$ /opt/pyvenv/bin/python -m evals.workflow.run_parallel_experiments
+{
+  "sectioning": {
+    "measurement_status": "OFFLINE_CONTROLLED_IO_LATENCY_SECTIONING",
+    "warning": "A 6ms per-worker controlled I/O wait is used because local deterministic review functions are otherwise too fast to demonstrate remote-call parallelism. Token figures are serialized artifact estimates.",
+    "sequential": {
+      "mean_wall_clock_ms": 20.477983000018867,
+      "p95_latency_ms": 22.643844000072022,
+      "estimated_tokens_total": 5515,
+      "mean_score": 1.0
+    },
+    "sectioned": {
+      "mean_wall_clock_ms": 8.708440519985743,
+      "p95_latency_ms": 10.380372999975407,
+      "estimated_tokens_total": 5515,
+      "mean_score": 1.0
+    }
+  },
+  "voting": {
+    "repeat": {
+      "mean_score_after_aggregation": 0.36,
+      "mean_pairwise_agreement": 1.0,
+      "mean_unique_contribution_per_voter": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "estimated_tokens_total": 5694,
+      "mean_n1_score": 0.36,
+      "score_improvement_over_n1": 0.0
+    },
+    "rubrics": {
+      "mean_score_after_aggregation": 1.0,
+      "mean_pairwise_agreement": 0.3333333333333333,
+      "mean_unique_contribution_per_voter": [
+        0.36,
+        0.32,
+        0.32
+      ],
+      "estimated_tokens_total": 5515,
+      "mean_n1_score": 0.36,
+      "score_improvement_over_n1": 0.64
+    },
+    "evidence": {
+      "mean_score_after_aggregation": 1.0,
+      "mean_pairwise_agreement": 0.3333333333333333,
+      "mean_unique_contribution_per_voter": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "estimated_tokens_total": 4985,
+      "mean_n1_score": 1.0,
+      "score_improvement_over_n1": 0.0
+    }
+  },
+  "rules": {
+    "majority": {
+      "mean_score": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "union": {
+      "mean_score": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "intersection": {
+      "mean_score": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "best-by-score": {
+      "mean_score": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "verdict": {
+      "best_by_score_beats_majority": true,
+      "important_caveat": "Offline best-by-score uses the benchmark deterministic scorer/oracle labels. Production selection requires a non-oracle reliable scorer."
+    }
+  }
+}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+exit=0
+$ /opt/pyvenv/bin/python -m evals.workflow.run_orchestrator_experiment
+{
+  "scaling": {
+    "measurement_status": "OFFLINE_CONTROLLED_ORCHESTRATOR_BOTTLENECK",
+    "warning": "Token counts are chars/4 estimates. Transcript handoffs are deliberately ~5k-token conversations and the deterministic synthesizer has a 35k-token attention scan budget to reproduce silent omission without a runtime error.",
+    "attention_scan_budget_tokens_est": 35000,
+    "runs_per_cell": 3,
+    "rows": [
+      {
+        "team_size": 3,
+        "mode": "artifact",
+        "run": 1,
+        "seed_role": "worker-2",
+        "orchestrator_input_tokens_est": 758,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 3,
+        "mode": "artifact",
+        "run": 2,
+        "seed_role": "worker-3",
+        "orchestrator_input_tokens_est": 758,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 3,
+        "mode": "artifact",
+        "run": 3,
+        "seed_role": "worker-1",
+        "orchestrator_input_tokens_est": 758,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 3,
+        "mode": "transcript",
+        "run": 1,
+        "seed_role": "worker-2",
+        "orchestrator_input_tokens_est": 19943,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 3,
+        "mode": "transcript",
+        "run": 2,
+        "seed_role": "worker-3",
+        "orchestrator_input_tokens_est": 19943,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 3,
+        "mode": "transcript",
+        "run": 3,
+        "seed_role": "worker-1",
+        "orchestrator_input_tokens_est": 19943,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 5,
+        "mode": "artifact",
+        "run": 1,
+        "seed_role": "worker-1",
+        "orchestrator_input_tokens_est": 1216,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 5,
+        "mode": "artifact",
+        "run": 2,
+        "seed_role": "worker-5",
+        "orchestrator_input_tokens_est": 1216,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 5,
+        "mode": "artifact",
+        "run": 3,
+        "seed_role": "worker-3",
+        "orchestrator_input_tokens_est": 1216,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 5,
+        "mode": "transcript",
+        "run": 1,
+        "seed_role": "worker-1",
+        "orchestrator_input_tokens_est": 33188,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 5,
+        "mode": "transcript",
+        "run": 2,
+        "seed_role": "worker-5",
+        "orchestrator_input_tokens_est": 33188,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 5,
+        "mode": "transcript",
+        "run": 3,
+        "seed_role": "worker-3",
+        "orchestrator_input_tokens_est": 33188,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 10,
+        "mode": "artifact",
+        "run": 1,
+        "seed_role": "worker-4",
+        "orchestrator_input_tokens_est": 2364,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 10,
+        "mode": "artifact",
+        "run": 2,
+        "seed_role": "worker-7",
+        "orchestrator_input_tokens_est": 2364,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 10,
+        "mode": "artifact",
+        "run": 3,
+        "seed_role": "worker-10",
+        "orchestrator_input_tokens_est": 2364,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 10,
+        "mode": "transcript",
+        "run": 1,
+        "seed_role": "worker-4",
+        "orchestrator_input_tokens_est": 66358,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": true,
+        "seed_survived": false
+      },
+      {
+        "team_size": 10,
+        "mode": "transcript",
+        "run": 2,
+        "seed_role": "worker-7",
+        "orchestrator_input_tokens_est": 66358,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": true,
+        "seed_survived": false
+      },
+      {
+        "team_size": 10,
+        "mode": "transcript",
+        "run": 3,
+        "seed_role": "worker-10",
+        "orchestrator_input_tokens_est": 66358,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": true,
+        "seed_survived": false
+      },
+      {
+        "team_size": 20,
+        "mode": "artifact",
+        "run": 1,
+        "seed_role": "worker-17",
+        "orchestrator_input_tokens_est": 4662,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 20,
+        "mode": "artifact",
+        "run": 2,
+        "seed_role": "worker-8",
+        "orchestrator_input_tokens_est": 4662,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 20,
+        "mode": "artifact",
+        "run": 3,
+        "seed_role": "worker-5",
+        "orchestrator_input_tokens_est": 4662,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": false,
+        "seed_survived": true
+      },
+      {
+        "team_size": 20,
+        "mode": "transcript",
+        "run": 1,
+        "seed_role": "worker-17",
+        "orchestrator_input_tokens_est": 133161,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": true,
+        "seed_survived": false
+      },
+      {
+        "team_size": 20,
+        "mode": "transcript",
+        "run": 2,
+        "seed_role": "worker-8",
+        "orchestrator_input_tokens_est": 133161,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": true,
+        "seed_survived": false
+      },
+      {
+        "team_size": 20,
+        "mode": "transcript",
+        "run": 3,
+        "seed_role": "worker-5",
+        "orchestrator_input_tokens_est": 133161,
+        "synthesis_score": 1.0,
+        "context_error": false,
+        "compaction_triggered": false,
+        "attention_budget_applied": true,
+        "seed_survived": false
+      }
+    ],
+    "survival": [
+      {
+        "team_size": 3,
+        "mode": "artifact",
+        "survival_rate": 1.0
+      },
+      {
+        "team_size": 3,
+        "mode": "transcript",
+        "survival_rate": 1.0
+      },
+      {
+        "team_size": 5,
+        "mode": "artifact",
+        "survival_rate": 1.0
+      },
+      {
+        "team_size": 5,
+        "mode": "transcript",
+        "survival_rate": 1.0
+      },
+      {
+        "team_size": 10,
+        "mode": "artifact",
+        "survival_rate": 1.0
+      },
+      {
+        "team_size": 10,
+        "mode": "transcript",
+        "survival_rate": 0.0
+      },
+      {
+        "team_size": 20,
+        "mode": "artifact",
+        "survival_rate": 1.0
+      },
+      {
+        "team_size": 20,
+        "mode": "transcript",
+        "survival_rate": 0.0
+      }
+    ],
+    "artifact_token_slope_per_worker": 229.67630057803467,
+    "transcript_token_slope_per_worker": 6661.236994219653,
+    "slope_ratio_transcript_to_artifact": 29.00271807520008
+  },
+  "fixes": {
+    "bounded_artifacts": {
+      "top_level_input_tokens_est": 4662,
+      "seed_survived": true
+    },
+    "hierarchical_synthesis": {
+      "top_level_input_tokens_est": 199,
+      "seed_survived": true,
+      "group_count": 5
+    },
+    "shared_store": {
+      "top_level_input_tokens_est": 94,
+      "seed_survived": true,
+      "real_finding_survived": true,
+      "store_path": "runs/shared-store/findings.jsonl"
+    }
+  },
+  "transition": {
+    "first_transcript_seed_drop_team_size": 10,
+    "runtime_errors_at_first_drop": 0,
+    "artifact_survival_all_team_sizes": true,
+    "argument": "In this controlled harness, transcript handoffs stop being sufficient at team size 10: the seeded finding begins disappearing with no runtime error. Bounded artifacts remain stable; hierarchical synthesis and a shared store restore survival while sharply reducing top-level context. This is the concrete trigger for externalized shared state."
+  }
+}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+exit=0
+$ /opt/pyvenv/bin/python -m evals.workflow.build_reports
+wrote reports/LAB61_REPORT.md
+wrote reports/LAB62_REPORT.md
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+exit=0

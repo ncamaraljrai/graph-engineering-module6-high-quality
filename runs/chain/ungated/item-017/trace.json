@@ -1,0 +1,109 @@
+{
+  "case_id": "item-017",
+  "mode": "ungated",
+  "output": "{\"findings\": [{\"line\": 4, \"category\": \"mutation_during_iteration\", \"severity\": \"high\", \"rationale\": \"dictionary mutated during iteration\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 4,
+        "category": "mutation_during_iteration",
+        "severity": "high",
+        "rationale": "dictionary mutated during iteration"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.3715410000495467,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "cleanup.py",
+        "line_count": 5,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def remove_empty(data):"
+          },
+          {
+            "number": 2,
+            "text": "    for key, value in data.items():"
+          },
+          {
+            "number": 3,
+            "text": "        if value is None:"
+          },
+          {
+            "number": 4,
+            "text": "            del data[key]"
+          },
+          {
+            "number": 5,
+            "text": "    return data"
+          }
+        ],
+        "source_sha256": "1227a1e25c3003f4a9ad74d81369b6aa3931bc2a5a2b49498a0690296e7a3c8b"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "1227a1e25c3003f4a9ad74d81369b6aa3931bc2a5a2b49498a0690296e7a3c8b",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              4
+            ],
+            "rationale": "Static cues indicate correctness review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "1227a1e25c3003f4a9ad74d81369b6aa3931bc2a5a2b49498a0690296e7a3c8b",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [
+          {
+            "line": 4,
+            "category": "mutation_during_iteration",
+            "severity": "high",
+            "rationale": "dictionary mutated during iteration",
+            "source_area": "robustness"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

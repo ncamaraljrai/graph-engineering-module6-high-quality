@@ -1,0 +1,77 @@
+{
+  "case_id": "item-023",
+  "artifacts": [
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "correctness review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-023/panel-correctness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "correctness"
+    },
+    {
+      "defects": [
+        {
+          "location": "line 4",
+          "observation": "Missing verified unsafe_deserialization defect: pickle deserialization can execute code.",
+          "rubric_criterion": "RQ6",
+          "severity": "blocking"
+        }
+      ],
+      "decision": "reject",
+      "rationale": "security review found 1 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-023/panel-security.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "security"
+    },
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "robustness review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-023/panel-robustness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "robustness"
+    }
+  ],
+  "merged": {
+    "defects": [
+      {
+        "location": "line 4",
+        "rubric_criterion": "RQ6",
+        "observation": "Missing verified unsafe_deserialization defect: pickle deserialization can execute code.",
+        "severity": "blocking",
+        "roles": [
+          "security"
+        ]
+      }
+    ],
+    "decision": "reject"
+  },
+  "sets": {
+    "correctness": [],
+    "security": [
+      [
+        "line 4",
+        "rq6",
+        "missing verified unsafe deserialization defect pickle deserialization can execute code"
+      ]
+    ],
+    "robustness": []
+  },
+  "pairwise_jaccard": {
+    "correctness-security": 0.0,
+    "correctness-robustness": 0.0,
+    "security-robustness": 0.0
+  },
+  "full_score": 1.0,
+  "score_without_role": {
+    "correctness": 1.0,
+    "security": 0.0,
+    "robustness": 1.0
+  },
+  "parallel_wall_ms": 1.3701069997296145,
+  "sequential_local_estimate_ms": 0.4719079997812514
+}

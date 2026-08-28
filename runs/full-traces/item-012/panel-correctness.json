@@ -1,0 +1,19 @@
+{
+  "role": "correctness",
+  "full_evidence": [
+    {
+      "line": 2,
+      "category": "float_money",
+      "severity": "high",
+      "message": "binary floating-point arithmetic used for money"
+    }
+  ],
+  "role_filtered_findings": [
+    {
+      "line": 2,
+      "category": "float_money",
+      "severity": "high",
+      "message": "binary floating-point arithmetic used for money"
+    }
+  ]
+}

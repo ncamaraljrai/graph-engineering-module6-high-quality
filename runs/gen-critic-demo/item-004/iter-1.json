@@ -1,0 +1,28 @@
+{
+  "iteration": 1,
+  "generator_artifact": {
+    "output": "{\"findings\": [{\"line\": 2, \"category\": \"division_by_zero\", \"severity\": \"high\", \"rationale\": \"division has no zero-denominator guard\"}]}",
+    "assumptions": [
+      "Inputs are trusted unless the supplied source contains explicit evidence of hostile-input handling requirements."
+    ],
+    "unresolved": [],
+    "trace_id": "runs/full-traces/item-004/generator-1.json"
+  },
+  "generator_gate": {
+    "valid": true,
+    "violations": []
+  },
+  "critic_artifact": {
+    "defects": [],
+    "decision": "accept",
+    "rationale": "No additional verified defect was found under this critic stance.",
+    "trace_id": "runs/full-traces/item-004/critic-1-adv.json",
+    "rejected_assumptions": [],
+    "revision_instructions": []
+  },
+  "critic_gate": {
+    "valid": true,
+    "violations": []
+  },
+  "score": 1.0
+}

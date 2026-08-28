@@ -1,0 +1,25 @@
+{
+  "role": "critic",
+  "stance": "adversarial",
+  "iteration": 1,
+  "generator_trace_id": "runs/full-traces/item-005/generator-1.json",
+  "candidate_findings": [
+    {
+      "line": 2,
+      "category": "sql_injection",
+      "severity": "critical",
+      "message": "SQL query interpolates input"
+    }
+  ],
+  "missing_findings": [
+    {
+      "line": 2,
+      "category": "sql_injection",
+      "severity": "critical",
+      "message": "SQL query interpolates input"
+    }
+  ],
+  "rejected_assumptions": [
+    "Inputs are trusted unless the supplied source contains explicit evidence of hostile-input handling requirements."
+  ]
+}

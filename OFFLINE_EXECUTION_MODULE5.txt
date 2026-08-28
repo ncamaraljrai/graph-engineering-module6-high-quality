@@ -1,0 +1,248 @@
+$ /opt/pyvenv/bin/python -m unittest discover -s tests -v
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+test_confirmation_rejects_garbage (test_module3_tools.ToolTests.test_confirmation_rejects_garbage) ... ok
+test_linter_finds_sql_injection (test_module3_tools.ToolTests.test_linter_finds_sql_injection) ... ok
+test_path_traversal_rejected (test_module3_tools.ToolTests.test_path_traversal_rejected) ... ok
+test_read_handle_has_no_write (test_module3_tools.ToolTests.test_read_handle_has_no_write) ... ok
+test_run_tests_confirmation_inspects_stderr_on_zero (test_module3_tools.ToolTests.test_run_tests_confirmation_inspects_stderr_on_zero) ... ok
+test_run_tests_executes_controlled_case (test_module3_tools.ToolTests.test_run_tests_executes_controlled_case) ... ok
+test_tool_schemas_are_strict_and_described (test_module3_tools.ToolTests.test_tool_schemas_are_strict_and_described) ... ok
+test_blocking_defect_forces_non_accept (test_multiagent_controls.MultiAgentContractTests.test_blocking_defect_forces_non_accept) ... ok
+test_generator_line_reference_gate (test_multiagent_controls.MultiAgentContractTests.test_generator_line_reference_gate) ... ok
+test_generator_requires_nontrivial_assumptions (test_multiagent_controls.MultiAgentContractTests.test_generator_requires_nontrivial_assumptions) ... ok
+test_jaccard (test_multiagent_controls.MultiAgentContractTests.test_jaccard) ... ok
+test_panel_merge_is_deterministic (test_multiagent_controls.MultiAgentContractTests.test_panel_merge_is_deterministic) ... ok
+test_cycle (test_plan_validator.PlanValidatorTests.test_cycle) ... ok
+test_dangling_dependency (test_plan_validator.PlanValidatorTests.test_dangling_dependency) ... ok
+test_forward_dependency (test_plan_validator.PlanValidatorTests.test_forward_dependency) ... ok
+test_step_bound (test_plan_validator.PlanValidatorTests.test_step_bound) ... ok
+test_topological_order (test_plan_validator.PlanValidatorTests.test_topological_order) ... ok
+test_unknown_tool (test_plan_validator.PlanValidatorTests.test_unknown_tool) ... ok
+test_unsatisfied_required_input (test_plan_validator.PlanValidatorTests.test_unsatisfied_required_input) ... ok
+test_vague_completion (test_plan_validator.PlanValidatorTests.test_vague_completion) ... ok
+test_valid_plan (test_plan_validator.PlanValidatorTests.test_valid_plan) ... ok
+test_artifacts_are_bounded (test_planner_controls.PlannerControlTests.test_artifacts_are_bounded) ... ok
+test_naive_repeats_successful_scope_step (test_planner_controls.PlannerControlTests.test_naive_repeats_successful_scope_step) ... ok
+test_one_strike_loses_transient_recovery (test_planner_controls.PlannerControlTests.test_one_strike_loses_transient_recovery) ... ok
+test_preserving_does_not_repeat_successful_scope_step (test_planner_controls.PlannerControlTests.test_preserving_does_not_repeat_successful_scope_step) ... ok
+test_two_strikes_escalates_persistent_failure (test_planner_controls.PlannerControlTests.test_two_strikes_escalates_persistent_failure) ... ok
+test_two_strikes_recovers_transient_failure (test_planner_controls.PlannerControlTests.test_two_strikes_recovers_transient_failure) ... ok
+test_bad_line_fails (test_reflection_controls.GateTests.test_bad_line_fails) ... ok
+test_blocking_forces_unsatisfactory (test_reflection_controls.GateTests.test_blocking_forces_unsatisfactory) ... ok
+test_duplicate_fails (test_reflection_controls.GateTests.test_duplicate_fails) ... ok
+test_valid_draft_passes (test_reflection_controls.GateTests.test_valid_draft_passes) ... ok
+test_false_positive (test_score.ScoreTests.test_false_positive) ... ok
+test_invalid_json_scores_zero (test_score.ScoreTests.test_invalid_json_scores_zero) ... ok
+test_one_missed (test_score.ScoreTests.test_one_missed) ... ok
+test_perfect (test_score.ScoreTests.test_perfect) ... ok
+test_parallel_tool_results_are_one_user_message (test_tool_loop_protocol.LoopTests.test_parallel_tool_results_are_one_user_message) ... ok
+test_pause_turn_is_resumed (test_tool_loop_protocol.LoopTests.test_pause_turn_is_resumed) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.894s
+
+OK
+exit=0
+$ /opt/pyvenv/bin/python -m evals.run_gen_critic_demo
+{
+  "measurement_status": "OFFLINE_STANCE_ABLATION",
+  "adversarial": {
+    "measurement_status": "OFFLINE_GEN_CRITIC_DEMO_ADVERSARIAL",
+    "n": 25,
+    "mean_score": 1.0,
+    "accept_at_iteration_1_rate": 0.68,
+    "mean_iterations": 1.32,
+    "blocking_defects_found_per_item": 0.28,
+    "assumptions_declared_per_item": 1.32,
+    "assumptions_rejected_per_item": 0.64,
+    "gate_failure_rate": 0.0,
+    "module2_reflection_demo": {
+      "mean_score": 1.0,
+      "accept_proxy": 0.68,
+      "mean_iterations": 1.32
+    },
+    "live_token_metrics": null,
+    "live_cached_tokens": null,
+    "live_cost_usd": null,
+    "noise_floor": null,
+    "lift_vs_module2_demonstrated": null,
+    "note": "Offline deterministic evidence demonstrates architecture and stance effects; API token/cost/cache and live lift require authenticated runs."
+  },
+  "neutral": {
+    "measurement_status": "OFFLINE_GEN_CRITIC_DEMO_NEUTRAL",
+    "n": 25,
+    "mean_score": 0.68,
+    "accept_at_iteration_1_rate": 1.0,
+    "mean_iterations": 1,
+    "blocking_defects_found_per_item": 0,
+    "assumptions_declared_per_item": 1,
+    "assumptions_rejected_per_item": 0,
+    "gate_failure_rate": 0.0,
+    "module2_reflection_demo": {
+      "mean_score": 1.0,
+      "accept_proxy": 0.68,
+      "mean_iterations": 1.32
+    },
+    "live_token_metrics": null,
+    "live_cached_tokens": null,
+    "live_cost_usd": null,
+    "noise_floor": null,
+    "lift_vs_module2_demonstrated": null,
+    "note": "Offline deterministic evidence demonstrates architecture and stance effects; API token/cost/cache and live lift require authenticated runs."
+  },
+  "delta_accept_at_1": -0.31999999999999995,
+  "delta_blocking_per_item": 0.28,
+  "delta_mean_score": 0.31999999999999995
+}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+exit=0
+$ /opt/pyvenv/bin/python -m evals.run_panel_demo
+{
+  "measurement_status": "OFFLINE_THREE_RUBRIC_PANEL_DEMO",
+  "n": 25,
+  "predeclared_thresholds": {
+    "pairwise_jaccard_redundant_above": 0.6,
+    "unique_contribution_not_earning_below": 0.1
+  },
+  "mean_pairwise_jaccard": {
+    "correctness-security": 0.0,
+    "correctness-robustness": 0.0,
+    "security-robustness": 0.0
+  },
+  "unique_contribution": {
+    "correctness": 0.36,
+    "security": 0.32,
+    "robustness": 0.32
+  },
+  "role_defect_counts": {
+    "correctness": 9,
+    "security": 8,
+    "robustness": 8
+  },
+  "defects_found_by_all_three": 0,
+  "total_merged_defects": 25,
+  "full_panel_mean_score": 1.0,
+  "role_decision_table": {
+    "correctness": {
+      "unique_defects": 9,
+      "unique_contribution": 0.36,
+      "score_with": 1.0,
+      "score_without": 0.64,
+      "delta": 0.36,
+      "added_cost_live": null,
+      "verdict": "keep"
+    },
+    "security": {
+      "unique_defects": 8,
+      "unique_contribution": 0.32,
+      "score_with": 1.0,
+      "score_without": 0.68,
+      "delta": 0.31999999999999995,
+      "added_cost_live": null,
+      "verdict": "keep"
+    },
+    "robustness": {
+      "unique_defects": 8,
+      "unique_contribution": 0.32,
+      "score_with": 1.0,
+      "score_without": 0.68,
+      "delta": 0.31999999999999995,
+      "added_cost_live": null,
+      "verdict": "keep"
+    }
+  },
+  "latency": {
+    "mean_parallel_panel_ms_local": 1.845552399954613,
+    "mean_sequential_local_estimate_ms": 0.7375601599960646,
+    "local_reduction_ms": -1.1079922399585485,
+    "warning": "Local regex/tool work is too small for this to model network LLM latency. Use live parallel calls for a production latency claim."
+  },
+  "live_tokens": null,
+  "live_cost_usd": null
+}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+exit=0
+$ /opt/pyvenv/bin/python -m evals.run_token_budget_demo
+{
+  "measurement_status": "OFFLINE_ESTIMATED_TOKEN_BUDGET_PROXY",
+  "warning": "estimated_tokens_per_item is chars/4 over bounded artifacts, not Anthropic billing tokens. Scores are deterministic proxies. Run live matched-budget experiments for a model-performance conclusion.",
+  "configurations": [
+    {
+      "configuration": "1 critic, combined rubric, 1 pass",
+      "estimated_tokens_per_item": 89,
+      "offline_score_proxy": 0.813,
+      "interpretation": "single broad deterministic tool pass from Module 3"
+    },
+    {
+      "configuration": "1 critic, combined rubric, 3 sequential passes",
+      "estimated_tokens_per_item": 223,
+      "offline_score_proxy": 1.0,
+      "interpretation": "same total perspective budget, serialized"
+    },
+    {
+      "configuration": "3 critics, distinct rubrics, parallel",
+      "estimated_tokens_per_item": 223,
+      "offline_score_proxy": 1.0,
+      "interpretation": "distinct role artifacts; latency can overlap"
+    },
+    {
+      "configuration": "Best-of-3 generation, 1 critic",
+      "estimated_tokens_per_item": 223,
+      "offline_score_proxy": 0.813,
+      "interpretation": "repeated same evidence surface adds no unique class offline"
+    }
+  ],
+  "offline_conclusion": "At the offline proxy budget, distinct rubrics dominate repeated same-surface sampling because they contribute different defect classes. This does not prove the live model result."
+}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+exit=0
+$ /opt/pyvenv/bin/python -m evals.build_module5_report
+wrote reports/MODULE5_REPORT.md
+wrote reports/PRODUCTION_MONITORING_MODULE5.md
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+exit=0

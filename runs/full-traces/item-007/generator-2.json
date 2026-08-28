@@ -1,0 +1,25 @@
+{
+  "role": "generator",
+  "iteration": 2,
+  "received_defects": [
+    {
+      "location": "line 1",
+      "observation": "Missing verified hardcoded_secret defect: credential-like value embedded in source.",
+      "rubric_criterion": "RQ6",
+      "severity": "blocking"
+    }
+  ],
+  "received_revision_instructions": [
+    "Add only the verified missing findings; preserve existing supported findings."
+  ],
+  "revised_output": {
+    "findings": [
+      {
+        "line": 1,
+        "category": "hardcoded_secret",
+        "severity": "critical",
+        "rationale": "credential-like value embedded in source"
+      }
+    ]
+  }
+}

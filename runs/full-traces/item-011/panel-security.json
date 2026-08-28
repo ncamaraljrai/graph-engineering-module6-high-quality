@@ -1,0 +1,12 @@
+{
+  "role": "security",
+  "full_evidence": [
+    {
+      "line": 4,
+      "category": "timezone_naive",
+      "severity": "medium",
+      "message": "naive local datetime creates ambiguous time semantics"
+    }
+  ],
+  "role_filtered_findings": []
+}

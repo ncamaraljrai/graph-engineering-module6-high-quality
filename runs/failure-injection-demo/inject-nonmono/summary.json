@@ -1,0 +1,10 @@
+{
+  "run": "inject-nonmono",
+  "mean_score": 0.6,
+  "sat_at_1_rate": 0.0,
+  "mean_iters": 5,
+  "non_mono_rate": 0.4,
+  "mean_best_minus_final_gap": 0.4,
+  "cost_usd": 0.0,
+  "measurement_status": "SIMULATED_DEMO"
+}

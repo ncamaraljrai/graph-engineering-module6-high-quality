@@ -1,0 +1,42 @@
+{
+  "case_id": "item-009",
+  "best_draft": "{\"findings\": [{\"line\": 6, \"category\": \"race_condition\", \"severity\": \"high\", \"rationale\": \"Concrete defect at line 6; it can produce incorrect or unsafe behavior under the triggering condition.\"}]}",
+  "best_score": 1.0,
+  "best_iteration": 0,
+  "returned_iteration": 0,
+  "final_draft": "{\"findings\": [{\"line\": 6, \"category\": \"race_condition\", \"severity\": \"high\", \"rationale\": \"Concrete defect at line 6; it can produce incorrect or unsafe behavior under the triggering condition.\"}]}",
+  "final_score": 1.0,
+  "termination_reason": "satisfaction-at-1",
+  "reflection_iterations": 1,
+  "mechanical_retries": 0,
+  "gate_checks": 1,
+  "gate_failures": 0,
+  "non_monotonic": false,
+  "per_iteration_scores": [
+    1.0
+  ],
+  "usages": [
+    {
+      "label": "generate",
+      "input_tokens": 128,
+      "output_tokens": 45,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.4
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 136,
+      "output_tokens": 59,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.0
+    }
+  ],
+  "total_cost_usd": 0.0,
+  "input_tokens": 264,
+  "output_tokens": 104,
+  "cached_tokens": 400
+}

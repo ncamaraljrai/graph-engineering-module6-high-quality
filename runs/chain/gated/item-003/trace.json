@@ -1,0 +1,101 @@
+{
+  "case_id": "item-003",
+  "mode": "gated",
+  "output": "{\"findings\": [{\"line\": 1, \"category\": \"missing_return\", \"severity\": \"medium\", \"rationale\": \"function computes/prints a value but returns None\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 1,
+        "category": "missing_return",
+        "severity": "medium",
+        "rationale": "function computes/prints a value but returns None"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.3048700000363169,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "result.py",
+        "line_count": 3,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def total(values):"
+          },
+          {
+            "number": 2,
+            "text": "    result = sum(values)"
+          },
+          {
+            "number": 3,
+            "text": "    print(result)"
+          }
+        ],
+        "source_sha256": "73bfe3aeb4cd9e2e5b7c587bf7dff2b85db250d69c46777dfec1bb5fc9256bdf"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "73bfe3aeb4cd9e2e5b7c587bf7dff2b85db250d69c46777dfec1bb5fc9256bdf",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              3
+            ],
+            "rationale": "Static cues indicate correctness review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "73bfe3aeb4cd9e2e5b7c587bf7dff2b85db250d69c46777dfec1bb5fc9256bdf",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [
+          {
+            "line": 1,
+            "category": "missing_return",
+            "severity": "medium",
+            "rationale": "function computes/prints a value but returns None",
+            "source_area": "robustness"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

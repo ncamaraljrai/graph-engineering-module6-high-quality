@@ -1,0 +1,37 @@
+{
+  "case_id": "item-023",
+  "iteration": 1,
+  "draft": "{\"findings\": [{\"line\": 4, \"category\": \"unsafe_deserialization\", \"severity\": \"critical\", \"rationale\": \"Concrete defect at line 4; it can produce incorrect or unsafe behavior under the triggering condition.\"}]}",
+  "gate_result": {
+    "passed": true,
+    "violations": [],
+    "new_regressions_vs_previous": []
+  },
+  "critique": {
+    "satisfactory": true,
+    "issues": [],
+    "revision_instructions": []
+  },
+  "score": 1.0,
+  "stopping_decision": "satisfaction-at-1",
+  "usage_so_far": [
+    {
+      "label": "generate",
+      "input_tokens": 124,
+      "output_tokens": 58,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.0
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 142,
+      "output_tokens": 48,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.1
+    }
+  ]
+}

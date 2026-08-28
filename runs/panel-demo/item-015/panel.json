@@ -1,0 +1,77 @@
+{
+  "case_id": "item-015",
+  "artifacts": [
+    {
+      "defects": [
+        {
+          "location": "line 4",
+          "observation": "Missing verified n_plus_one defect: query executed inside loop.",
+          "rubric_criterion": "RQ6",
+          "severity": "major"
+        }
+      ],
+      "decision": "revise",
+      "rationale": "correctness review found 1 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-015/panel-correctness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "correctness"
+    },
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "security review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-015/panel-security.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "security"
+    },
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "robustness review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-015/panel-robustness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "robustness"
+    }
+  ],
+  "merged": {
+    "defects": [
+      {
+        "location": "line 4",
+        "rubric_criterion": "RQ6",
+        "observation": "Missing verified n_plus_one defect: query executed inside loop.",
+        "severity": "major",
+        "roles": [
+          "correctness"
+        ]
+      }
+    ],
+    "decision": "accept"
+  },
+  "sets": {
+    "correctness": [
+      [
+        "line 4",
+        "rq6",
+        "missing verified n plus one defect query executed inside loop"
+      ]
+    ],
+    "security": [],
+    "robustness": []
+  },
+  "pairwise_jaccard": {
+    "correctness-security": 0.0,
+    "correctness-robustness": 0.0,
+    "security-robustness": 0.0
+  },
+  "full_score": 1.0,
+  "score_without_role": {
+    "correctness": 0.0,
+    "security": 1.0,
+    "robustness": 1.0
+  },
+  "parallel_wall_ms": 1.8328619999010698,
+  "sequential_local_estimate_ms": 0.6871730001876131
+}

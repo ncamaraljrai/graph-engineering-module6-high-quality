@@ -1,0 +1,77 @@
+{
+  "case_id": "item-010",
+  "artifacts": [
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "correctness review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-010/panel-correctness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "correctness"
+    },
+    {
+      "defects": [
+        {
+          "location": "line 6",
+          "observation": "Missing verified path_traversal defect: untrusted path may escape intended root.",
+          "rubric_criterion": "RQ6",
+          "severity": "blocking"
+        }
+      ],
+      "decision": "reject",
+      "rationale": "security review found 1 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-010/panel-security.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "security"
+    },
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "robustness review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-010/panel-robustness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "robustness"
+    }
+  ],
+  "merged": {
+    "defects": [
+      {
+        "location": "line 6",
+        "rubric_criterion": "RQ6",
+        "observation": "Missing verified path_traversal defect: untrusted path may escape intended root.",
+        "severity": "blocking",
+        "roles": [
+          "security"
+        ]
+      }
+    ],
+    "decision": "reject"
+  },
+  "sets": {
+    "correctness": [],
+    "security": [
+      [
+        "line 6",
+        "rq6",
+        "missing verified path traversal defect untrusted path may escape intended root"
+      ]
+    ],
+    "robustness": []
+  },
+  "pairwise_jaccard": {
+    "correctness-security": 0.0,
+    "correctness-robustness": 0.0,
+    "security-robustness": 0.0
+  },
+  "full_score": 1.0,
+  "score_without_role": {
+    "correctness": 1.0,
+    "security": 0.0,
+    "robustness": 1.0
+  },
+  "parallel_wall_ms": 1.547863999803667,
+  "sequential_local_estimate_ms": 0.6710070001645363
+}

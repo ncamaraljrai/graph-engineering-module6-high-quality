@@ -1,0 +1,28 @@
+{
+  "role": "generator",
+  "iteration": 1,
+  "tool": "run_linter",
+  "profile": "basic",
+  "raw_tool_result": {
+    "findings": [
+      {
+        "line": 2,
+        "category": "division_by_zero",
+        "severity": "high",
+        "message": "division has no zero-denominator guard"
+      }
+    ],
+    "parse_error": null
+  },
+  "refined_findings": [
+    {
+      "line": 2,
+      "category": "division_by_zero",
+      "severity": "high",
+      "message": "division has no zero-denominator guard"
+    }
+  ],
+  "assumptions": [
+    "Inputs are trusted unless the supplied source contains explicit evidence of hostile-input handling requirements."
+  ]
+}

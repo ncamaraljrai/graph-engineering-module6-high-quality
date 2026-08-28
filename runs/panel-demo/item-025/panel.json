@@ -1,0 +1,77 @@
+{
+  "case_id": "item-025",
+  "artifacts": [
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "correctness review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-025/panel-correctness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "correctness"
+    },
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "security review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-025/panel-security.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "security"
+    },
+    {
+      "defects": [
+        {
+          "location": "line 7",
+          "observation": "Missing verified pagination_loss defect: final short page is discarded before append.",
+          "rubric_criterion": "RQ6",
+          "severity": "major"
+        }
+      ],
+      "decision": "revise",
+      "rationale": "robustness review found 1 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-025/panel-robustness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "robustness"
+    }
+  ],
+  "merged": {
+    "defects": [
+      {
+        "location": "line 7",
+        "rubric_criterion": "RQ6",
+        "observation": "Missing verified pagination_loss defect: final short page is discarded before append.",
+        "severity": "major",
+        "roles": [
+          "robustness"
+        ]
+      }
+    ],
+    "decision": "accept"
+  },
+  "sets": {
+    "correctness": [],
+    "security": [],
+    "robustness": [
+      [
+        "line 7",
+        "rq6",
+        "missing verified pagination loss defect final short page is discarded before append"
+      ]
+    ]
+  },
+  "pairwise_jaccard": {
+    "correctness-security": 0.0,
+    "correctness-robustness": 0.0,
+    "security-robustness": 0.0
+  },
+  "full_score": 1.0,
+  "score_without_role": {
+    "correctness": 1.0,
+    "security": 1.0,
+    "robustness": 0.0
+  },
+  "parallel_wall_ms": 1.8100279999089253,
+  "sequential_local_estimate_ms": 0.7421730001624383
+}

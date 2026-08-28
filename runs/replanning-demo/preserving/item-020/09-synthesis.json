@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 5, \"category\": \"toctou\", \"severity\": \"high\", \"rationale\": \"check and use are separate operations\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

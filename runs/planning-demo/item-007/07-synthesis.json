@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 1, \"category\": \"hardcoded_secret\", \"severity\": \"critical\", \"rationale\": \"credential-like value embedded in source\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

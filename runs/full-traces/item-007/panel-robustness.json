@@ -1,0 +1,12 @@
+{
+  "role": "robustness",
+  "full_evidence": [
+    {
+      "line": 1,
+      "category": "hardcoded_secret",
+      "severity": "critical",
+      "message": "credential-like value embedded in source"
+    }
+  ],
+  "role_filtered_findings": []
+}

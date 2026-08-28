@@ -1,0 +1,12 @@
+{
+  "role": "robustness",
+  "full_evidence": [
+    {
+      "line": 4,
+      "category": "tls_verification_disabled",
+      "severity": "high",
+      "message": "TLS verification disabled"
+    }
+  ],
+  "role_filtered_findings": []
+}

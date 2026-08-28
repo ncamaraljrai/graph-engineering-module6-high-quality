@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 2, \"category\": \"unbounded_retry\", \"severity\": \"high\", \"rationale\": \"retry loop has no bound/backoff\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

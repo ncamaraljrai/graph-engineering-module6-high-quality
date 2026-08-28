@@ -1,0 +1,77 @@
+{
+  "case_id": "item-014",
+  "artifacts": [
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "correctness review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-014/panel-correctness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "correctness"
+    },
+    {
+      "defects": [
+        {
+          "location": "line 5",
+          "observation": "Missing verified authz_bypass defect: record is returned without authorization check.",
+          "rubric_criterion": "RQ6",
+          "severity": "blocking"
+        }
+      ],
+      "decision": "reject",
+      "rationale": "security review found 1 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-014/panel-security.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "security"
+    },
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "robustness review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-014/panel-robustness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "robustness"
+    }
+  ],
+  "merged": {
+    "defects": [
+      {
+        "location": "line 5",
+        "rubric_criterion": "RQ6",
+        "observation": "Missing verified authz_bypass defect: record is returned without authorization check.",
+        "severity": "blocking",
+        "roles": [
+          "security"
+        ]
+      }
+    ],
+    "decision": "reject"
+  },
+  "sets": {
+    "correctness": [],
+    "security": [
+      [
+        "line 5",
+        "rq6",
+        "missing verified authz bypass defect record is returned without authorization check"
+      ]
+    ],
+    "robustness": []
+  },
+  "pairwise_jaccard": {
+    "correctness-security": 0.0,
+    "correctness-robustness": 0.0,
+    "security-robustness": 0.0
+  },
+  "full_score": 1.0,
+  "score_without_role": {
+    "correctness": 1.0,
+    "security": 0.0,
+    "robustness": 1.0
+  },
+  "parallel_wall_ms": 2.4982519998957287,
+  "sequential_local_estimate_ms": 0.7720590001554228
+}

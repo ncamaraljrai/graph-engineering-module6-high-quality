@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 4, \"category\": \"cache_key_scope\", \"severity\": \"critical\", \"rationale\": \"tenant id omitted from cache key\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

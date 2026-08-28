@@ -1,0 +1,35 @@
+{
+  "measurement_status": "OFFLINE_TOOL_DEMO",
+  "case_id": "item-020",
+  "tool_call": {
+    "name": "run_linter",
+    "arguments": {
+      "profile": "all"
+    },
+    "result": {
+      "findings": [
+        {
+          "line": 4,
+          "category": "path_traversal",
+          "severity": "critical",
+          "message": "untrusted path may escape intended root"
+        },
+        {
+          "line": 5,
+          "category": "toctou",
+          "severity": "high",
+          "message": "check and use are separate operations"
+        }
+      ],
+      "parse_error": null
+    },
+    "confirmation": {
+      "accepted": true,
+      "verdict": "accept",
+      "reason": "non-empty linter findings validated"
+    },
+    "latency_ms": 0.147252000260778
+  },
+  "draft": "{\"findings\": [{\"line\": 4, \"category\": \"path_traversal\", \"severity\": \"critical\", \"rationale\": \"untrusted path may escape intended root\"}, {\"line\": 5, \"category\": \"toctou\", \"severity\": \"high\", \"rationale\": \"check and use are separate operations\"}]}",
+  "score": 0.666667
+}

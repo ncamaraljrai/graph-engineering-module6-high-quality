@@ -1,0 +1,12 @@
+{
+  "role": "correctness",
+  "full_evidence": [
+    {
+      "line": 6,
+      "category": "race_condition",
+      "severity": "high",
+      "message": "shared read-modify-write is unsynchronized"
+    }
+  ],
+  "role_filtered_findings": []
+}

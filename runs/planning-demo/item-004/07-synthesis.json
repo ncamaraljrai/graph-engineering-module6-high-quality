@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 2, \"category\": \"division_by_zero\", \"severity\": \"high\", \"rationale\": \"division has no zero-denominator guard\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

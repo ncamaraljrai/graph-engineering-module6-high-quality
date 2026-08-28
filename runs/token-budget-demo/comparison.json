@@ -1,0 +1,31 @@
+{
+  "measurement_status": "OFFLINE_ESTIMATED_TOKEN_BUDGET_PROXY",
+  "warning": "estimated_tokens_per_item is chars/4 over bounded artifacts, not Anthropic billing tokens. Scores are deterministic proxies. Run live matched-budget experiments for a model-performance conclusion.",
+  "configurations": [
+    {
+      "configuration": "1 critic, combined rubric, 1 pass",
+      "estimated_tokens_per_item": 89,
+      "offline_score_proxy": 0.813,
+      "interpretation": "single broad deterministic tool pass from Module 3"
+    },
+    {
+      "configuration": "1 critic, combined rubric, 3 sequential passes",
+      "estimated_tokens_per_item": 223,
+      "offline_score_proxy": 1.0,
+      "interpretation": "same total perspective budget, serialized"
+    },
+    {
+      "configuration": "3 critics, distinct rubrics, parallel",
+      "estimated_tokens_per_item": 223,
+      "offline_score_proxy": 1.0,
+      "interpretation": "distinct role artifacts; latency can overlap"
+    },
+    {
+      "configuration": "Best-of-3 generation, 1 critic",
+      "estimated_tokens_per_item": 223,
+      "offline_score_proxy": 0.813,
+      "interpretation": "repeated same evidence surface adds no unique class offline"
+    }
+  ],
+  "offline_conclusion": "At the offline proxy budget, distinct rubrics dominate repeated same-surface sampling because they contribute different defect classes. This does not prove the live model result."
+}

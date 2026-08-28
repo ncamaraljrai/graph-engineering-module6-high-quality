@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 4, \"category\": \"mutation_during_iteration\", \"severity\": \"high\", \"rationale\": \"dictionary mutated during iteration\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

@@ -1,0 +1,139 @@
+{
+  "case_id": "item-012",
+  "output": "{\"findings\": [{\"line\": 2, \"category\": \"float_money\", \"severity\": \"high\", \"rationale\": \"binary floating-point arithmetic used for money\"}]}",
+  "plan": {
+    "objective": "Review the supplied Python code and return only real correctness, security, authorization, data-integrity, concurrency, resource, or reliability defects as structured JSON findings with line, category, severity, and rationale.",
+    "steps": [
+      {
+        "id": "s0",
+        "description": "Identify the code's risk surface before selecting evidence.",
+        "tool": null,
+        "depends_on": [],
+        "produces": "risk_scope",
+        "success_criterion": "risk_scope names at least one concrete review focus",
+        "requires": [
+          "code"
+        ]
+      },
+      {
+        "id": "s1",
+        "description": "Run deterministic static analysis for candidate defects.",
+        "tool": "run_linter",
+        "depends_on": [
+          "s0"
+        ],
+        "produces": "lint_findings",
+        "success_criterion": "linter result is confirmed and has a findings array",
+        "requires": [
+          "code",
+          "risk_scope"
+        ]
+      },
+      {
+        "id": "s2",
+        "description": "Validate relevance, line location, and duplicate evidence.",
+        "tool": null,
+        "depends_on": [
+          "s1"
+        ],
+        "produces": "verified_findings",
+        "success_criterion": "all retained findings cite valid lines and pass relevance checks",
+        "requires": [
+          "code",
+          "lint_findings"
+        ]
+      },
+      {
+        "id": "s3",
+        "description": "Produce the final machine-readable code review.",
+        "tool": null,
+        "depends_on": [
+          "s2"
+        ],
+        "produces": "review_json",
+        "success_criterion": "output parses as JSON with a findings array",
+        "requires": [
+          "verified_findings"
+        ]
+      }
+    ],
+    "completion_criterion": "review_json parses as JSON and contains only verified defects supported by the supplied code"
+  },
+  "artifacts": [
+    {
+      "step_id": "s0",
+      "status": "success",
+      "produced_name": "risk_scope",
+      "produced_value": "data-integrity",
+      "summary": "Risk scope: data-integrity",
+      "success_criterion": "risk_scope names at least one concrete review focus",
+      "criterion_met": true,
+      "tool_name": null,
+      "attempt": 1
+    },
+    {
+      "step_id": "s1",
+      "status": "success",
+      "produced_name": "lint_findings",
+      "produced_value": "{\"findings\": [{\"line\": 2, \"category\": \"float_money\", \"severity\": \"high\", \"message\": \"binary floating-point arithmetic used for money\"}], \"parse_error\": null}",
+      "summary": "Static analysis returned 1 candidate finding(s).",
+      "success_criterion": "linter result is confirmed and has a findings array",
+      "criterion_met": true,
+      "tool_name": "run_linter",
+      "attempt": 1
+    },
+    {
+      "step_id": "s2",
+      "status": "success",
+      "produced_name": "verified_findings",
+      "produced_value": "[{\"line\": 2, \"category\": \"float_money\", \"severity\": \"high\", \"message\": \"binary floating-point arithmetic used for money\"}]",
+      "summary": "Confirmed 1 finding(s) after evidence checks.",
+      "success_criterion": "all retained findings cite valid lines and pass relevance checks",
+      "criterion_met": true,
+      "tool_name": null,
+      "attempt": 1
+    },
+    {
+      "step_id": "s3",
+      "status": "success",
+      "produced_name": "review_json",
+      "produced_value": "{\"findings\": [{\"line\": 2, \"category\": \"float_money\", \"severity\": \"high\", \"rationale\": \"binary floating-point arithmetic used for money\"}]}",
+      "summary": "Built final structured review.",
+      "success_criterion": "output parses as JSON with a findings array",
+      "criterion_met": true,
+      "tool_name": null,
+      "attempt": 1
+    }
+  ],
+  "missing": [],
+  "blocked_steps": [],
+  "failure_counts": {},
+  "execution_history": [
+    "s0",
+    "s1",
+    "s2",
+    "s3"
+  ],
+  "metrics": {
+    "initial_plan_valid": true,
+    "plan_validation_attempts": 1,
+    "validation_violations": [],
+    "steps_executed": 4,
+    "successful_steps": 4,
+    "criterion_caught_failures": 0,
+    "replans": 0,
+    "escalations": 0,
+    "abandoned_planning": false,
+    "duplicated_step_executions": 0,
+    "side_effect_count": 1,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cost_usd": 0.0,
+    "model_latency_ms": 0.0,
+    "tool_latency_ms": 0.09926900020218454,
+    "estimated_context_tokens": 3313,
+    "cached_tokens": 0
+  }
+}

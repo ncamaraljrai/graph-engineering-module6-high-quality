@@ -1,0 +1,100 @@
+{
+  "case_id": "item-022",
+  "mode": "ungated",
+  "output": "{\"findings\": []}",
+  "ranked": {
+    "findings": [],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": true,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.334846000100697,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "preview.py",
+        "line_count": 6,
+        "lines": [
+          {
+            "number": 1,
+            "text": "import requests"
+          },
+          {
+            "number": 2,
+            "text": ""
+          },
+          {
+            "number": 3,
+            "text": "def preview(url):"
+          },
+          {
+            "number": 4,
+            "text": "    response = requests.get(url, timeout=3)"
+          },
+          {
+            "number": 5,
+            "text": "    response.raise_for_status()"
+          },
+          {
+            "number": 6,
+            "text": "    return response.text[:1000]"
+          }
+        ],
+        "source_sha256": "e0f739d9fc833ec48017cedb41b58656b97ae78dcd83737db7001f7ead7e1851"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "e0f739d9fc833ec48017cedb41b58656b97ae78dcd83737db7001f7ead7e1851",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              1
+            ],
+            "rationale": "Controlled plausible-but-incomplete risk classification."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": false,
+        "violations": [
+          "semantic: source has security cues at lines [4] but route omitted security"
+        ],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "e0f739d9fc833ec48017cedb41b58656b97ae78dcd83737db7001f7ead7e1851",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

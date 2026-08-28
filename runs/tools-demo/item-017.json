@@ -1,0 +1,29 @@
+{
+  "measurement_status": "OFFLINE_TOOL_DEMO",
+  "case_id": "item-017",
+  "tool_call": {
+    "name": "run_linter",
+    "arguments": {
+      "profile": "all"
+    },
+    "result": {
+      "findings": [
+        {
+          "line": 4,
+          "category": "mutation_during_iteration",
+          "severity": "high",
+          "message": "dictionary mutated during iteration"
+        }
+      ],
+      "parse_error": null
+    },
+    "confirmation": {
+      "accepted": true,
+      "verdict": "accept",
+      "reason": "non-empty linter findings validated"
+    },
+    "latency_ms": 0.1839960000324936
+  },
+  "draft": "{\"findings\": [{\"line\": 4, \"category\": \"mutation_during_iteration\", \"severity\": \"high\", \"rationale\": \"dictionary mutated during iteration\"}]}",
+  "score": 1.0
+}

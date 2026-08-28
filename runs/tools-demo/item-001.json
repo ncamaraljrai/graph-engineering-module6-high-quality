@@ -1,0 +1,29 @@
+{
+  "measurement_status": "OFFLINE_TOOL_DEMO",
+  "case_id": "item-001",
+  "tool_call": {
+    "name": "run_linter",
+    "arguments": {
+      "profile": "all"
+    },
+    "result": {
+      "findings": [
+        {
+          "line": 2,
+          "category": "index_error",
+          "severity": "high",
+          "message": "loop bound can index one past the intended range"
+        }
+      ],
+      "parse_error": null
+    },
+    "confirmation": {
+      "accepted": true,
+      "verdict": "accept",
+      "reason": "non-empty linter findings validated"
+    },
+    "latency_ms": 0.9082440001293435
+  },
+  "draft": "{\"findings\": [{\"line\": 2, \"category\": \"index_error\", \"severity\": \"high\", \"rationale\": \"loop bound can index one past the intended range\"}]}",
+  "score": 1.0
+}

@@ -1,0 +1,25 @@
+{
+  "role": "generator",
+  "iteration": 2,
+  "received_defects": [
+    {
+      "location": "line 4",
+      "observation": "Missing verified ssrf defect: server fetches arbitrary supplied URL.",
+      "rubric_criterion": "RQ6",
+      "severity": "blocking"
+    }
+  ],
+  "received_revision_instructions": [
+    "Add only the verified missing findings; preserve existing supported findings."
+  ],
+  "revised_output": {
+    "findings": [
+      {
+        "line": 4,
+        "category": "ssrf",
+        "severity": "critical",
+        "rationale": "server fetches arbitrary supplied URL"
+      }
+    ]
+  }
+}

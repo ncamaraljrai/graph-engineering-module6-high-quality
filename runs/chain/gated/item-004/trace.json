@@ -1,0 +1,97 @@
+{
+  "case_id": "item-004",
+  "mode": "gated",
+  "output": "{\"findings\": [{\"line\": 2, \"category\": \"division_by_zero\", \"severity\": \"high\", \"rationale\": \"division has no zero-denominator guard\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 2,
+        "category": "division_by_zero",
+        "severity": "high",
+        "rationale": "division has no zero-denominator guard"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.25793899999371206,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "ratio.py",
+        "line_count": 2,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def ratio(success, total):"
+          },
+          {
+            "number": 2,
+            "text": "    return success / total"
+          }
+        ],
+        "source_sha256": "b67299d005feb1c52f5473945a3e7e4b105cbb4f554bb696b1c6da321b73bd63"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "b67299d005feb1c52f5473945a3e7e4b105cbb4f554bb696b1c6da321b73bd63",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              2
+            ],
+            "rationale": "Static cues indicate correctness review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "b67299d005feb1c52f5473945a3e7e4b105cbb4f554bb696b1c6da321b73bd63",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [
+          {
+            "line": 2,
+            "category": "division_by_zero",
+            "severity": "high",
+            "rationale": "division has no zero-denominator guard",
+            "source_area": "robustness"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

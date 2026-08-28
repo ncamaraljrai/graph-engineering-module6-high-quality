@@ -1,0 +1,89 @@
+{
+  "strategy": "preserving",
+  "received_successful_results": [
+    {
+      "step_id": "s0",
+      "status": "success",
+      "produced_name": "risk_scope",
+      "produced_value": "data-integrity",
+      "summary": "Risk scope: data-integrity",
+      "success_criterion": "risk_scope names at least one concrete review focus",
+      "criterion_met": true,
+      "tool_name": null,
+      "attempt": 1
+    }
+  ],
+  "failed_step": {
+    "step_id": "s1",
+    "status": "failed",
+    "produced_name": "lint_findings",
+    "produced_value": "{\"error\": \"rate_limit\", \"message\": \"controlled failure injection\"}",
+    "summary": "Static-analysis tool was unavailable.",
+    "success_criterion": "linter result is confirmed and has a findings array",
+    "criterion_met": false,
+    "tool_name": "run_linter",
+    "attempt": 2
+  },
+  "plan": {
+    "objective": "Review the supplied Python code and return only real correctness, security, authorization, data-integrity, concurrency, resource, or reliability defects as structured JSON findings with line, category, severity, and rationale.",
+    "steps": [
+      {
+        "id": "s0",
+        "description": "Identify the code's risk surface before selecting evidence.",
+        "tool": null,
+        "depends_on": [],
+        "produces": "risk_scope",
+        "success_criterion": "risk_scope names at least one concrete review focus",
+        "requires": [
+          "code"
+        ]
+      },
+      {
+        "id": "s1",
+        "description": "Run deterministic static analysis for candidate defects.",
+        "tool": "run_linter",
+        "depends_on": [
+          "s0"
+        ],
+        "produces": "lint_findings",
+        "success_criterion": "linter result is confirmed and has a findings array",
+        "requires": [
+          "code",
+          "risk_scope"
+        ]
+      },
+      {
+        "id": "s2",
+        "description": "Validate relevance, line location, and duplicate evidence.",
+        "tool": null,
+        "depends_on": [
+          "s1"
+        ],
+        "produces": "verified_findings",
+        "success_criterion": "all retained findings cite valid lines and pass relevance checks",
+        "requires": [
+          "code",
+          "lint_findings"
+        ]
+      },
+      {
+        "id": "s3",
+        "description": "Produce the final machine-readable code review.",
+        "tool": null,
+        "depends_on": [
+          "s2"
+        ],
+        "produces": "review_json",
+        "success_criterion": "output parses as JSON with a findings array",
+        "requires": [
+          "verified_findings"
+        ]
+      }
+    ],
+    "completion_criterion": "review_json parses as JSON and contains only verified defects supported by the supplied code"
+  },
+  "validation": {
+    "valid": true,
+    "violations": []
+  }
+}

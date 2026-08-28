@@ -1,0 +1,48 @@
+[
+  {
+    "case": "normal-approve",
+    "result": {
+      "ok": true,
+      "comment_id": "ccfe4f2168"
+    }
+  },
+  {
+    "case": "normal-deny",
+    "result": {
+      "ok": false,
+      "is_error": true,
+      "message": "Write declined by user; no side effect occurred."
+    }
+  },
+  {
+    "case": "invalid-severity",
+    "result": {
+      "ok": false,
+      "is_error": true,
+      "message": "severity must be one of ['critical', 'high', 'low', 'medium']",
+      "code": "invalid_arguments"
+    }
+  },
+  {
+    "case": "path-traversal",
+    "result": {
+      "ok": false,
+      "is_error": true,
+      "message": "path must be repository-relative and may not contain '..'",
+      "code": "path_violation"
+    }
+  },
+  {
+    "case": "dry-run",
+    "result": {
+      "ok": true,
+      "dry_run": true,
+      "would_write": {
+        "file": "sample.py",
+        "line": 3,
+        "severity": "medium",
+        "body": "Dry-run should not write."
+      }
+    }
+  }
+]

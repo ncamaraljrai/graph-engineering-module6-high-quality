@@ -1,0 +1,30 @@
+You are reviewing one Python code snippet.
+
+Identify real defects that could cause incorrect behavior, a security problem,
+data corruption, resource leakage, or a material reliability problem.
+
+Return ONLY one JSON object with this shape:
+{
+  "findings": [
+    {
+      "line": 1,
+      "category": "short_snake_case_category",
+      "severity": "low|medium|high|critical",
+      "rationale": "one concise sentence"
+    }
+  ]
+}
+
+Rules:
+- Report only defects you can support from the supplied code.
+- Use the line number where the defect is introduced.
+- Do not report style preferences.
+- Do not invent missing context.
+- Use an empty findings list if there is no supported defect.
+
+File: {file_name}
+
+Code:
+```python
+{code}
+```

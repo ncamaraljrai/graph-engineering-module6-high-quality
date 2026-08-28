@@ -1,0 +1,29 @@
+{
+  "measurement_status": "OFFLINE_TOOL_DEMO",
+  "case_id": "item-005",
+  "tool_call": {
+    "name": "run_linter",
+    "arguments": {
+      "profile": "all"
+    },
+    "result": {
+      "findings": [
+        {
+          "line": 2,
+          "category": "sql_injection",
+          "severity": "critical",
+          "message": "SQL query interpolates input"
+        }
+      ],
+      "parse_error": null
+    },
+    "confirmation": {
+      "accepted": true,
+      "verdict": "accept",
+      "reason": "non-empty linter findings validated"
+    },
+    "latency_ms": 0.1111970000238216
+  },
+  "draft": "{\"findings\": [{\"line\": 2, \"category\": \"sql_injection\", \"severity\": \"critical\", \"rationale\": \"SQL query interpolates input\"}]}",
+  "score": 1.0
+}

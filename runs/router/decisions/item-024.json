@@ -1,0 +1,15 @@
+{
+  "case_id": "item-024",
+  "raw": {
+    "route": "complex",
+    "confidence": 0.94,
+    "rationale": "Cross-step concurrency/control-flow cue needs the panel."
+  },
+  "executed": {
+    "route": "complex",
+    "confidence": 0.94,
+    "rationale": "Cross-step concurrency/control-flow cue needs the panel."
+  },
+  "score": 1.0,
+  "relative_cost": 10.0
+}

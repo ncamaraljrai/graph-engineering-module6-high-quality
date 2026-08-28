@@ -1,0 +1,64 @@
+{
+  "case_id": "item-006",
+  "iteration": 2,
+  "draft": "{\"findings\": [{\"line\": 4, \"category\": \"swallowed_exception\", \"severity\": \"medium\", \"rationale\": \"Concrete defect at line 4; it can produce incorrect or unsafe behavior under the triggering condition.\"}]}",
+  "gate_result": {
+    "passed": true,
+    "violations": [],
+    "new_regressions_vs_previous": []
+  },
+  "critique": {
+    "satisfactory": false,
+    "issues": [
+      {
+        "location": "overall review",
+        "observation": "Rewrite the otherwise-correct review for a different presentation style.",
+        "rubric_criterion": "DF5",
+        "severity": "minor"
+      }
+    ],
+    "revision_instructions": [
+      "Restructure the review and reconsider the finding wording."
+    ]
+  },
+  "score": 1.0,
+  "stopping_decision": "continue",
+  "usage_so_far": [
+    {
+      "label": "generate",
+      "input_tokens": 125,
+      "output_tokens": 59,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.1
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 120,
+      "output_tokens": 49,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.2
+    },
+    {
+      "label": "revise",
+      "input_tokens": 130,
+      "output_tokens": 59,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.2
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 121,
+      "output_tokens": 50,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.3
+    }
+  ]
+}

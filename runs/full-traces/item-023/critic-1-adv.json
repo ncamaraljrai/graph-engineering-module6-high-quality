@@ -1,0 +1,25 @@
+{
+  "role": "critic",
+  "stance": "adversarial",
+  "iteration": 1,
+  "generator_trace_id": "runs/full-traces/item-023/generator-1.json",
+  "candidate_findings": [
+    {
+      "line": 4,
+      "category": "unsafe_deserialization",
+      "severity": "critical",
+      "message": "pickle deserialization can execute code"
+    }
+  ],
+  "missing_findings": [
+    {
+      "line": 4,
+      "category": "unsafe_deserialization",
+      "severity": "critical",
+      "message": "pickle deserialization can execute code"
+    }
+  ],
+  "rejected_assumptions": [
+    "Inputs are trusted unless the supplied source contains explicit evidence of hostile-input handling requirements."
+  ]
+}

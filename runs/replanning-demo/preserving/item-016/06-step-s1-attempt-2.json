@@ -1,0 +1,29 @@
+{
+  "step": {
+    "id": "s1",
+    "description": "Run deterministic static analysis for candidate defects.",
+    "tool": "run_linter",
+    "depends_on": [
+      "s0"
+    ],
+    "produces": "lint_findings",
+    "success_criterion": "linter result is confirmed and has a findings array",
+    "requires": [
+      "code",
+      "risk_scope"
+    ]
+  },
+  "artifact": {
+    "step_id": "s1",
+    "status": "success",
+    "produced_name": "lint_findings",
+    "produced_value": "{\"findings\": [{\"line\": 5, \"category\": \"blocking_async\", \"severity\": \"high\", \"message\": \"blocking sleep stalls async event loop\"}], \"parse_error\": null}",
+    "summary": "Static analysis returned 1 candidate finding(s).",
+    "success_criterion": "linter result is confirmed and has a findings array",
+    "criterion_met": true,
+    "tool_name": "run_linter",
+    "attempt": 2
+  },
+  "success_criterion_checked": true,
+  "remaining_task_budget": 24000
+}

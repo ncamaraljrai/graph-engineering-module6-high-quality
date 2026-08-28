@@ -1,0 +1,68 @@
+{
+  "measurement_status": "OFFLINE_PLANNING_DEMO",
+  "methodology_warning": "Plan generation is deterministic in this offline proof. Quality is from real deterministic tool/refinement execution. Do not report plan-validity, cache, token, cost, or planner lift as Anthropic metrics.",
+  "dataset_n": 25,
+  "planning_candidate_n": 5,
+  "planning_candidate_fraction": 0.2,
+  "candidate_subset_ids": [
+    "item-021",
+    "item-022",
+    "item-023",
+    "item-024",
+    "item-025"
+  ],
+  "quality": {
+    "planning_full_mean": 1.0,
+    "planning_candidate_mean": 1.0,
+    "tools_full_mean": 0.81333336,
+    "tools_candidate_mean": 0.6,
+    "delta_vs_tools_full": 0.18666664,
+    "delta_vs_tools_candidate": 0.4,
+    "baseline_mean": null,
+    "reflection_mean": null,
+    "noise_floor": null,
+    "live_lift_demonstrated": null
+  },
+  "plan_health": {
+    "first_attempt_plan_validity_rate": 0.8,
+    "validation_violation_distribution": {
+      "unknown_tool": 1,
+      "dangling_dependency": 1,
+      "step_bound": 1,
+      "cycle": 2,
+      "forward_dependency": 2
+    },
+    "mean_steps_executed": 4,
+    "step_count_distribution": {
+      "4": 25
+    },
+    "step_success_rate": 1.0,
+    "successes_caught_as_actual_failures_by_criterion": 0,
+    "replan_rate": 0.0,
+    "escalation_rate": 0.0,
+    "planning_abandoned_items": []
+  },
+  "cost": {
+    "anthropic_input_tokens": null,
+    "anthropic_output_tokens": null,
+    "anthropic_cached_tokens": null,
+    "anthropic_total_cost_usd": null,
+    "cost_multiple_vs_direct": null,
+    "cost_per_point_vs_reflection": null,
+    "cost_per_point_vs_tools": null,
+    "cache_read_verified_nonzero": false,
+    "cache_ablation_5_items": null,
+    "offline_estimated_context_tokens": 84818,
+    "note": "Actual token/cost/cache figures require the authenticated live run. Offline estimated_context_tokens are character-based context units."
+  },
+  "latency": {
+    "mean_wall_clock_ms": 1.1923018400011642,
+    "p95_wall_clock_ms": 2.19395500016617,
+    "measurement_scope": "local deterministic execution only"
+  },
+  "verdict": {
+    "ship_globally": false,
+    "recommendation": "Do not ship autonomous planning globally for this single-snippet code-review task. Only 20% of items are plausible candidates. Route simple items to the cheaper tool pipeline; for hard items first test whether a fixed candidate-generation -> evidence-confirmation chain captures the same lift at lower cost. Promote to planning only if a live planning delta exceeds the Module 1 noise floor and justifies the measured cost multiple."
+  },
+  "wall_clock_seconds_all": 0.03169082200020057
+}

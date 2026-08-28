@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 7, \"category\": \"pagination_loss\", \"severity\": \"high\", \"rationale\": \"final short page is discarded before append\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

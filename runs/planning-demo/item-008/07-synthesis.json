@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 2, \"category\": \"resource_leak\", \"severity\": \"medium\", \"rationale\": \"opened file is not deterministically closed\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

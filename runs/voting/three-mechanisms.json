@@ -1,0 +1,38 @@
+{
+  "repeat": {
+    "mean_score_after_aggregation": 0.36,
+    "mean_pairwise_agreement": 1.0,
+    "mean_unique_contribution_per_voter": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "estimated_tokens_total": 5694,
+    "mean_n1_score": 0.36,
+    "score_improvement_over_n1": 0.0
+  },
+  "rubrics": {
+    "mean_score_after_aggregation": 1.0,
+    "mean_pairwise_agreement": 0.3333333333333333,
+    "mean_unique_contribution_per_voter": [
+      0.36,
+      0.32,
+      0.32
+    ],
+    "estimated_tokens_total": 5515,
+    "mean_n1_score": 0.36,
+    "score_improvement_over_n1": 0.64
+  },
+  "evidence": {
+    "mean_score_after_aggregation": 1.0,
+    "mean_pairwise_agreement": 0.3333333333333333,
+    "mean_unique_contribution_per_voter": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "estimated_tokens_total": 4985,
+    "mean_n1_score": 1.0,
+    "score_improvement_over_n1": 0.0
+  }
+}

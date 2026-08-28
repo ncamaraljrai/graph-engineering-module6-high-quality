@@ -1,0 +1,19 @@
+{
+  "role": "robustness",
+  "full_evidence": [
+    {
+      "line": 9,
+      "category": "deadlock",
+      "severity": "critical",
+      "message": "lock acquisition order is inconsistent"
+    }
+  ],
+  "role_filtered_findings": [
+    {
+      "line": 9,
+      "category": "deadlock",
+      "severity": "critical",
+      "message": "lock acquisition order is inconsistent"
+    }
+  ]
+}

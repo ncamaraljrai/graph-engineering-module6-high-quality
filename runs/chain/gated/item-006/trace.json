@@ -1,0 +1,109 @@
+{
+  "case_id": "item-006",
+  "mode": "gated",
+  "output": "{\"findings\": [{\"line\": 4, \"category\": \"swallowed_exception\", \"severity\": \"medium\", \"rationale\": \"bare except hides unexpected failures\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 4,
+        "category": "swallowed_exception",
+        "severity": "medium",
+        "rationale": "bare except hides unexpected failures"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.2658210000845429,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "parser.py",
+        "line_count": 5,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def load_number(text):"
+          },
+          {
+            "number": 2,
+            "text": "    try:"
+          },
+          {
+            "number": 3,
+            "text": "        return int(text)"
+          },
+          {
+            "number": 4,
+            "text": "    except:"
+          },
+          {
+            "number": 5,
+            "text": "        return 0"
+          }
+        ],
+        "source_sha256": "971759d153ed4a99a9515984ab99c82556f2fe8ad51b4be215386efc53771aad"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "971759d153ed4a99a9515984ab99c82556f2fe8ad51b4be215386efc53771aad",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              4
+            ],
+            "rationale": "Static cues indicate correctness review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "971759d153ed4a99a9515984ab99c82556f2fe8ad51b4be215386efc53771aad",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [
+          {
+            "line": 4,
+            "category": "swallowed_exception",
+            "severity": "medium",
+            "rationale": "bare except hides unexpected failures",
+            "source_area": "robustness"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

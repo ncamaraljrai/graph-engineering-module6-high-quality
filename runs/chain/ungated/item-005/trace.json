@@ -1,0 +1,88 @@
+{
+  "case_id": "item-005",
+  "mode": "ungated",
+  "output": "{\"findings\": []}",
+  "ranked": {
+    "findings": [],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": true,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.2945339999769203,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "users.py",
+        "line_count": 3,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def find_user(conn, name):"
+          },
+          {
+            "number": 2,
+            "text": "    sql = f\"SELECT * FROM users WHERE name = '{name}'\""
+          },
+          {
+            "number": 3,
+            "text": "    return conn.execute(sql).fetchall()"
+          }
+        ],
+        "source_sha256": "77b78d83a2989c7115db7c914d9a7aa54a2d625c8b542a5cde2b556df0f1d002"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "77b78d83a2989c7115db7c914d9a7aa54a2d625c8b542a5cde2b556df0f1d002",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              1
+            ],
+            "rationale": "Controlled plausible-but-incomplete risk classification."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": false,
+        "violations": [
+          "semantic: source has security cues at lines [2] but route omitted security"
+        ],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "77b78d83a2989c7115db7c914d9a7aa54a2d625c8b542a5cde2b556df0f1d002",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

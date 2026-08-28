@@ -1,0 +1,19 @@
+{
+  "role": "correctness",
+  "full_evidence": [
+    {
+      "line": 4,
+      "category": "swallowed_exception",
+      "severity": "medium",
+      "message": "bare except hides unexpected failures"
+    }
+  ],
+  "role_filtered_findings": [
+    {
+      "line": 4,
+      "category": "swallowed_exception",
+      "severity": "medium",
+      "message": "bare except hides unexpected failures"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "case_id": "item-023",
+  "mode": "gated",
+  "output": "{\"findings\": [{\"line\": 4, \"category\": \"unsafe_deserialization\", \"severity\": \"critical\", \"rationale\": \"pickle deserialization can execute code\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 4,
+        "category": "unsafe_deserialization",
+        "severity": "critical",
+        "rationale": "pickle deserialization can execute code"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.24802400002954528,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "session.py",
+        "line_count": 4,
+        "lines": [
+          {
+            "number": 1,
+            "text": "import pickle"
+          },
+          {
+            "number": 2,
+            "text": ""
+          },
+          {
+            "number": 3,
+            "text": "def restore(blob):"
+          },
+          {
+            "number": 4,
+            "text": "    return pickle.loads(blob)"
+          }
+        ],
+        "source_sha256": "ccded85e8da22813ffdfda7406a27801cdae250e8c77687ea65bc50c69b377ac"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "ccded85e8da22813ffdfda7406a27801cdae250e8c77687ea65bc50c69b377ac",
+        "areas": [
+          {
+            "id": "area-security",
+            "kind": "security",
+            "cue_lines": [
+              4
+            ],
+            "rationale": "Static cues indicate security review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "ccded85e8da22813ffdfda7406a27801cdae250e8c77687ea65bc50c69b377ac",
+        "reviewed_area_ids": [
+          "area-security"
+        ],
+        "findings": [
+          {
+            "line": 4,
+            "category": "unsafe_deserialization",
+            "severity": "critical",
+            "rationale": "pickle deserialization can execute code",
+            "source_area": "security"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "case_id": "item-021",
+  "iteration": 1,
+  "draft": "{\"findings\": [{\"line\": 9, \"category\": \"deadlock\", \"severity\": \"critical\", \"rationale\": \"Concrete defect at line 9; it can produce incorrect or unsafe behavior under the triggering condition.\"}]}",
+  "gate_result": {
+    "passed": true,
+    "violations": [],
+    "new_regressions_vs_previous": []
+  },
+  "critique": {
+    "satisfactory": true,
+    "issues": [],
+    "revision_instructions": []
+  },
+  "score": 1.0,
+  "stopping_decision": "satisfaction-at-1",
+  "usage_so_far": [
+    {
+      "label": "generate",
+      "input_tokens": 122,
+      "output_tokens": 56,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.3
+    },
+    {
+      "label": "mechanical_retry",
+      "input_tokens": 133,
+      "output_tokens": 50,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.4
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 140,
+      "output_tokens": 46,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.4
+    }
+  ]
+}

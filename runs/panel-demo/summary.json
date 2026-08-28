@@ -1,0 +1,63 @@
+{
+  "measurement_status": "OFFLINE_THREE_RUBRIC_PANEL_DEMO",
+  "n": 25,
+  "predeclared_thresholds": {
+    "pairwise_jaccard_redundant_above": 0.6,
+    "unique_contribution_not_earning_below": 0.1
+  },
+  "mean_pairwise_jaccard": {
+    "correctness-security": 0.0,
+    "correctness-robustness": 0.0,
+    "security-robustness": 0.0
+  },
+  "unique_contribution": {
+    "correctness": 0.36,
+    "security": 0.32,
+    "robustness": 0.32
+  },
+  "role_defect_counts": {
+    "correctness": 9,
+    "security": 8,
+    "robustness": 8
+  },
+  "defects_found_by_all_three": 0,
+  "total_merged_defects": 25,
+  "full_panel_mean_score": 1.0,
+  "role_decision_table": {
+    "correctness": {
+      "unique_defects": 9,
+      "unique_contribution": 0.36,
+      "score_with": 1.0,
+      "score_without": 0.64,
+      "delta": 0.36,
+      "added_cost_live": null,
+      "verdict": "keep"
+    },
+    "security": {
+      "unique_defects": 8,
+      "unique_contribution": 0.32,
+      "score_with": 1.0,
+      "score_without": 0.68,
+      "delta": 0.31999999999999995,
+      "added_cost_live": null,
+      "verdict": "keep"
+    },
+    "robustness": {
+      "unique_defects": 8,
+      "unique_contribution": 0.32,
+      "score_with": 1.0,
+      "score_without": 0.68,
+      "delta": 0.31999999999999995,
+      "added_cost_live": null,
+      "verdict": "keep"
+    }
+  },
+  "latency": {
+    "mean_parallel_panel_ms_local": 1.845552399954613,
+    "mean_sequential_local_estimate_ms": 0.7375601599960646,
+    "local_reduction_ms": -1.1079922399585485,
+    "warning": "Local regex/tool work is too small for this to model network LLM latency. Use live parallel calls for a production latency claim."
+  },
+  "live_tokens": null,
+  "live_cost_usd": null
+}

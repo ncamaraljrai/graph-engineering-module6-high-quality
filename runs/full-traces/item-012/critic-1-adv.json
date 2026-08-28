@@ -1,0 +1,16 @@
+{
+  "role": "critic",
+  "stance": "adversarial",
+  "iteration": 1,
+  "generator_trace_id": "runs/full-traces/item-012/generator-1.json",
+  "candidate_findings": [
+    {
+      "line": 2,
+      "category": "float_money",
+      "severity": "high",
+      "message": "binary floating-point arithmetic used for money"
+    }
+  ],
+  "missing_findings": [],
+  "rejected_assumptions": []
+}

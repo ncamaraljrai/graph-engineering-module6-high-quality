@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 5, \"category\": \"authz_bypass\", \"severity\": \"critical\", \"rationale\": \"record is returned without authorization check\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

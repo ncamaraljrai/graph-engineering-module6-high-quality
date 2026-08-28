@@ -1,0 +1,16 @@
+{
+  "role": "critic",
+  "stance": "neutral",
+  "iteration": 1,
+  "generator_trace_id": "runs/full-traces/item-003/generator-1.json",
+  "candidate_findings": [
+    {
+      "line": 1,
+      "category": "missing_return",
+      "severity": "medium",
+      "message": "function computes/prints a value but returns None"
+    }
+  ],
+  "missing_findings": [],
+  "rejected_assumptions": []
+}

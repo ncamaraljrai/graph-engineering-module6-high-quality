@@ -1,0 +1,12 @@
+{
+  "role": "robustness",
+  "full_evidence": [
+    {
+      "line": 4,
+      "category": "ssrf",
+      "severity": "critical",
+      "message": "server fetches arbitrary supplied URL"
+    }
+  ],
+  "role_filtered_findings": []
+}

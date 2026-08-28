@@ -1,0 +1,101 @@
+{
+  "case_id": "item-012",
+  "mode": "gated",
+  "output": "{\"findings\": [{\"line\": 2, \"category\": \"float_money\", \"severity\": \"high\", \"rationale\": \"binary floating-point arithmetic used for money\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 2,
+        "category": "float_money",
+        "severity": "high",
+        "rationale": "binary floating-point arithmetic used for money"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.35586800004239194,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "billing.py",
+        "line_count": 3,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def invoice_total(unit_price, qty, tax_rate):"
+          },
+          {
+            "number": 2,
+            "text": "    subtotal = float(unit_price) * qty"
+          },
+          {
+            "number": 3,
+            "text": "    return round(subtotal * (1 + tax_rate), 2)"
+          }
+        ],
+        "source_sha256": "b64d2e966b6bd368aad83148528220c786dbcad6a0c8a1c5ae9d930aae611e0f"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "b64d2e966b6bd368aad83148528220c786dbcad6a0c8a1c5ae9d930aae611e0f",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              2
+            ],
+            "rationale": "Static cues indicate correctness review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "b64d2e966b6bd368aad83148528220c786dbcad6a0c8a1c5ae9d930aae611e0f",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [
+          {
+            "line": 2,
+            "category": "float_money",
+            "severity": "high",
+            "rationale": "binary floating-point arithmetic used for money",
+            "source_area": "robustness"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

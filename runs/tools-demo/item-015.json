@@ -1,0 +1,29 @@
+{
+  "measurement_status": "OFFLINE_TOOL_DEMO",
+  "case_id": "item-015",
+  "tool_call": {
+    "name": "run_linter",
+    "arguments": {
+      "profile": "all"
+    },
+    "result": {
+      "findings": [
+        {
+          "line": 4,
+          "category": "n_plus_one",
+          "severity": "medium",
+          "message": "query executed inside loop"
+        }
+      ],
+      "parse_error": null
+    },
+    "confirmation": {
+      "accepted": true,
+      "verdict": "accept",
+      "reason": "non-empty linter findings validated"
+    },
+    "latency_ms": 0.15021600029285764
+  },
+  "draft": "{\"findings\": [{\"line\": 4, \"category\": \"n_plus_one\", \"severity\": \"medium\", \"rationale\": \"query executed inside loop\"}]}",
+  "score": 1.0
+}

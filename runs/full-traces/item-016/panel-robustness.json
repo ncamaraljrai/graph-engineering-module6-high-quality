@@ -1,0 +1,19 @@
+{
+  "role": "robustness",
+  "full_evidence": [
+    {
+      "line": 5,
+      "category": "blocking_async",
+      "severity": "high",
+      "message": "blocking sleep stalls async event loop"
+    }
+  ],
+  "role_filtered_findings": [
+    {
+      "line": 5,
+      "category": "blocking_async",
+      "severity": "high",
+      "message": "blocking sleep stalls async event loop"
+    }
+  ]
+}

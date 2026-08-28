@@ -1,0 +1,101 @@
+{
+  "case_id": "item-002",
+  "mode": "ungated",
+  "output": "{\"findings\": [{\"line\": 1, \"category\": \"mutable_default\", \"severity\": \"medium\", \"rationale\": \"mutable default argument persists across calls\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 1,
+        "category": "mutable_default",
+        "severity": "medium",
+        "rationale": "mutable default argument persists across calls"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.298010000051363,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "defaults.py",
+        "line_count": 3,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def add_tag(tag, tags=[]):"
+          },
+          {
+            "number": 2,
+            "text": "    tags.append(tag)"
+          },
+          {
+            "number": 3,
+            "text": "    return tags"
+          }
+        ],
+        "source_sha256": "63f907db0abce3b06912a1bd76fc7bbd16c7f29db614d367e90dd5cc6f8b2854"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "63f907db0abce3b06912a1bd76fc7bbd16c7f29db614d367e90dd5cc6f8b2854",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              1
+            ],
+            "rationale": "Static cues indicate correctness review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "63f907db0abce3b06912a1bd76fc7bbd16c7f29db614d367e90dd5cc6f8b2854",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [
+          {
+            "line": 1,
+            "category": "mutable_default",
+            "severity": "medium",
+            "rationale": "mutable default argument persists across calls",
+            "source_area": "robustness"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

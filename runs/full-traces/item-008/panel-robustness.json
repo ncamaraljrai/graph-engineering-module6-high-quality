@@ -1,0 +1,19 @@
+{
+  "role": "robustness",
+  "full_evidence": [
+    {
+      "line": 2,
+      "category": "resource_leak",
+      "severity": "medium",
+      "message": "opened file is not deterministically closed"
+    }
+  ],
+  "role_filtered_findings": [
+    {
+      "line": 2,
+      "category": "resource_leak",
+      "severity": "medium",
+      "message": "opened file is not deterministically closed"
+    }
+  ]
+}

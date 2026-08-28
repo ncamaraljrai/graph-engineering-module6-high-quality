@@ -1,0 +1,12 @@
+{
+  "role": "correctness",
+  "full_evidence": [
+    {
+      "line": 4,
+      "category": "unsafe_deserialization",
+      "severity": "critical",
+      "message": "pickle deserialization can execute code"
+    }
+  ],
+  "role_filtered_findings": []
+}

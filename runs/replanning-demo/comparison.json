@@ -1,0 +1,30 @@
+[
+  {
+    "variant": "naive",
+    "measurement_status": "OFFLINE_CONTROLLED_REPLAN_DEMO",
+    "mean_score": 1.0,
+    "actual_anthropic_tokens": null,
+    "actual_cost_usd": null,
+    "estimated_context_tokens": 50791,
+    "mean_steps_executed": 6,
+    "duplicated_step_executions": 10,
+    "side_effect_count": 20,
+    "mean_latency_ms": 1.6256218998933036,
+    "items_exceeding_total_step_bound": 0,
+    "replan_rate": 1.0
+  },
+  {
+    "variant": "preserving",
+    "measurement_status": "OFFLINE_CONTROLLED_REPLAN_DEMO",
+    "mean_score": 1.0,
+    "actual_anthropic_tokens": null,
+    "actual_cost_usd": null,
+    "estimated_context_tokens": 45643,
+    "mean_steps_executed": 5,
+    "duplicated_step_executions": 0,
+    "side_effect_count": 10,
+    "mean_latency_ms": 1.2638792999496218,
+    "items_exceeding_total_step_bound": 0,
+    "replan_rate": 1.0
+  }
+]

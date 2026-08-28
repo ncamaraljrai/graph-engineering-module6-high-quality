@@ -1,0 +1,77 @@
+{
+  "case_id": "item-024",
+  "artifacts": [
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "correctness review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-024/panel-correctness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "correctness"
+    },
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "security review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-024/panel-security.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "security"
+    },
+    {
+      "defects": [
+        {
+          "location": "line 4",
+          "observation": "Missing verified non_atomic_check_set defect: check-then-set is not atomic.",
+          "rubric_criterion": "RQ6",
+          "severity": "major"
+        }
+      ],
+      "decision": "revise",
+      "rationale": "robustness review found 1 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-024/panel-robustness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "robustness"
+    }
+  ],
+  "merged": {
+    "defects": [
+      {
+        "location": "line 4",
+        "rubric_criterion": "RQ6",
+        "observation": "Missing verified non_atomic_check_set defect: check-then-set is not atomic.",
+        "severity": "major",
+        "roles": [
+          "robustness"
+        ]
+      }
+    ],
+    "decision": "accept"
+  },
+  "sets": {
+    "correctness": [],
+    "security": [],
+    "robustness": [
+      [
+        "line 4",
+        "rq6",
+        "missing verified non atomic check set defect check then set is not atomic"
+      ]
+    ]
+  },
+  "pairwise_jaccard": {
+    "correctness-security": 0.0,
+    "correctness-robustness": 0.0,
+    "security-robustness": 0.0
+  },
+  "full_score": 1.0,
+  "score_without_role": {
+    "correctness": 1.0,
+    "security": 1.0,
+    "robustness": 0.0
+  },
+  "parallel_wall_ms": 1.8934929998977168,
+  "sequential_local_estimate_ms": 0.8031050001591211
+}

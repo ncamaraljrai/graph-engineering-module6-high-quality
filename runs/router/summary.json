@@ -1,0 +1,80 @@
+{
+  "measurement_status": "OFFLINE_CALIBRATED_ROUTER_DEMO",
+  "warning": "Calibration uses deterministic route outputs and relative cost units. The offline scorer has zero run variance, so the offline noise floor for route selection is 0.0. This is not the live Module 1 noise floor.",
+  "global_threshold": 0.8,
+  "per_route_thresholds": {
+    "simple": 0.85,
+    "standard": 0.8,
+    "complex": 0.72,
+    "other": 0.0
+  },
+  "asymmetry_justification": "False-simple can silently omit security/complex defects, so simple requires high confidence. False-complex mainly spends extra cost, so complex entry is deliberately more permissive for cross-step cues.",
+  "cross_product_ids": [
+    "item-001",
+    "item-005",
+    "item-009",
+    "item-010",
+    "item-014",
+    "item-016",
+    "item-019",
+    "item-021",
+    "item-022",
+    "item-025"
+  ],
+  "calibration": [
+    {
+      "bucket": "0.5-0.7",
+      "n": 0,
+      "actual_accuracy": null
+    },
+    {
+      "bucket": "0.7-0.8",
+      "n": 2,
+      "actual_accuracy": 0.0
+    },
+    {
+      "bucket": "0.8-0.9",
+      "n": 0,
+      "actual_accuracy": null
+    },
+    {
+      "bucket": "0.9-1.0",
+      "n": 8,
+      "actual_accuracy": 1.0
+    }
+  ],
+  "routing_error_distribution": {
+    "over_routing": 2,
+    "under_routing": 0,
+    "correct": 8
+  },
+  "threshold_recommendation": "Keep 0.80 globally, require 0.85 for simple, and allow 0.72 for complex cross-step cues. Low-confidence standard cases go to other; live confidence must be recalibrated from actual route accuracy.",
+  "full_set_comparison": {
+    "cheapest": {
+      "mean_score": 0.56,
+      "total_relative_cost_units": 25.0,
+      "mean_relative_cost_units": 1.0,
+      "mean_latency_ms_local": 0.16630328001156158
+    },
+    "expensive": {
+      "mean_score": 1.0,
+      "total_relative_cost_units": 300.0,
+      "mean_relative_cost_units": 12.0,
+      "mean_latency_ms_local": 0.8929691999901479
+    },
+    "routed": {
+      "mean_score": 1.0,
+      "total_relative_cost_units": 145.0,
+      "mean_relative_cost_units": 5.8,
+      "mean_latency_ms_local": 0.44640676000199164
+    }
+  },
+  "route_distribution": {
+    "simple": 7,
+    "standard": 8,
+    "complex": 3,
+    "other": 7
+  },
+  "live_cost_usd": null,
+  "live_model_confidence_calibration": null
+}

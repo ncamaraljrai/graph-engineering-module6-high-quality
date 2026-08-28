@@ -1,0 +1,16 @@
+{
+  "role": "critic",
+  "stance": "neutral",
+  "iteration": 1,
+  "generator_trace_id": "runs/full-traces/item-001/generator-1.json",
+  "candidate_findings": [
+    {
+      "line": 2,
+      "category": "index_error",
+      "severity": "high",
+      "message": "loop bound can index one past the intended range"
+    }
+  ],
+  "missing_findings": [],
+  "rejected_assumptions": []
+}

@@ -1,0 +1,10 @@
+{
+  "failed_step": "s1",
+  "failure_count": 2,
+  "blocked_steps": [
+    "s2",
+    "s3"
+  ],
+  "policy": "escalate_after_2",
+  "visibility_requirement": "final synthesis must state the gap"
+}

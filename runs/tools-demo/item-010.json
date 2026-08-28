@@ -1,0 +1,29 @@
+{
+  "measurement_status": "OFFLINE_TOOL_DEMO",
+  "case_id": "item-010",
+  "tool_call": {
+    "name": "run_linter",
+    "arguments": {
+      "profile": "all"
+    },
+    "result": {
+      "findings": [
+        {
+          "line": 5,
+          "category": "path_traversal",
+          "severity": "critical",
+          "message": "untrusted path may escape intended root"
+        }
+      ],
+      "parse_error": null
+    },
+    "confirmation": {
+      "accepted": true,
+      "verdict": "accept",
+      "reason": "non-empty linter findings validated"
+    },
+    "latency_ms": 0.1866510001491406
+  },
+  "draft": "{\"findings\": [{\"line\": 5, \"category\": \"path_traversal\", \"severity\": \"critical\", \"rationale\": \"untrusted path may escape intended root\"}]}",
+  "score": 0.0
+}

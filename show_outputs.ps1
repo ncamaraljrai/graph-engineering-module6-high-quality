@@ -1,0 +1,10 @@
+Write-Host "REAL OFFLINE OUTPUT:"
+Get-Content ".\outputs\01-OFFLINE_VALIDATION-ACTUAL.txt"
+
+Write-Host ""
+Write-Host "REAL API OUTPUTS (after running .\run_module1.ps1):"
+Write-Host "  runs\setup\effort-comparison.json"
+Write-Host "  runs\setup\effort-comparison.md"
+Write-Host "  runs\baseline\summary-run1.json"
+Write-Host "  runs\baseline\summary-run2.json"
+Write-Host "  BASELINE_REPORT.md"

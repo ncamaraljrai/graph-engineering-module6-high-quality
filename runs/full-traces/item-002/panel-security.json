@@ -1,0 +1,12 @@
+{
+  "role": "security",
+  "full_evidence": [
+    {
+      "line": 1,
+      "category": "mutable_default",
+      "severity": "medium",
+      "message": "mutable default argument persists across calls"
+    }
+  ],
+  "role_filtered_findings": []
+}

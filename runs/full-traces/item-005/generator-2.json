@@ -1,0 +1,25 @@
+{
+  "role": "generator",
+  "iteration": 2,
+  "received_defects": [
+    {
+      "location": "line 2",
+      "observation": "Missing verified sql_injection defect: SQL query interpolates input.",
+      "rubric_criterion": "RQ6",
+      "severity": "blocking"
+    }
+  ],
+  "received_revision_instructions": [
+    "Add only the verified missing findings; preserve existing supported findings."
+  ],
+  "revised_output": {
+    "findings": [
+      {
+        "line": 2,
+        "category": "sql_injection",
+        "severity": "critical",
+        "rationale": "SQL query interpolates input"
+      }
+    ]
+  }
+}

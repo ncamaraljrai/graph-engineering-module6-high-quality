@@ -1,0 +1,77 @@
+{
+  "case_id": "item-021",
+  "artifacts": [
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "correctness review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-021/panel-correctness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "correctness"
+    },
+    {
+      "defects": [],
+      "decision": "accept",
+      "rationale": "security review found 0 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-021/panel-security.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "security"
+    },
+    {
+      "defects": [
+        {
+          "location": "line 9",
+          "observation": "Missing verified deadlock defect: lock acquisition order is inconsistent.",
+          "rubric_criterion": "RQ6",
+          "severity": "blocking"
+        }
+      ],
+      "decision": "reject",
+      "rationale": "robustness review found 1 role-specific defect(s).",
+      "trace_id": "runs/full-traces/item-021/panel-robustness.json",
+      "rejected_assumptions": [],
+      "revision_instructions": [],
+      "reviewer_role": "robustness"
+    }
+  ],
+  "merged": {
+    "defects": [
+      {
+        "location": "line 9",
+        "rubric_criterion": "RQ6",
+        "observation": "Missing verified deadlock defect: lock acquisition order is inconsistent.",
+        "severity": "blocking",
+        "roles": [
+          "robustness"
+        ]
+      }
+    ],
+    "decision": "reject"
+  },
+  "sets": {
+    "correctness": [],
+    "security": [],
+    "robustness": [
+      [
+        "line 9",
+        "rq6",
+        "missing verified deadlock defect lock acquisition order is inconsistent"
+      ]
+    ]
+  },
+  "pairwise_jaccard": {
+    "correctness-security": 0.0,
+    "correctness-robustness": 0.0,
+    "security-robustness": 0.0
+  },
+  "full_score": 1.0,
+  "score_without_role": {
+    "correctness": 1.0,
+    "security": 1.0,
+    "robustness": 0.0
+  },
+  "parallel_wall_ms": 3.152983999825665,
+  "sequential_local_estimate_ms": 0.9415739996256889
+}

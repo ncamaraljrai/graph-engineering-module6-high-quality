@@ -1,0 +1,42 @@
+{
+  "dataset_version": "support-code-review-v1",
+  "method": "Partitioned before Module 4 measurements. The Track A dataset contains small single-file snippets, so autonomous planning is rarely warranted. The five hard cases are retained as a conservative proxy for decomposition risk; they represent only 20% of the 25-item frozen set.",
+  "planning_candidates": [
+    {
+      "id": "item-021",
+      "reason": "cross-function lock-order reasoning"
+    },
+    {
+      "id": "item-022",
+      "reason": "security boundary requires evidence verification"
+    },
+    {
+      "id": "item-023",
+      "reason": "high-impact deserialization path"
+    },
+    {
+      "id": "item-024",
+      "reason": "check-then-act concurrency semantics"
+    },
+    {
+      "id": "item-025",
+      "reason": "multi-step pagination control-flow reasoning"
+    }
+  ],
+  "count": 5,
+  "full_set_count": 25,
+  "fraction": 0.2,
+  "engineering_note": "Because fewer than one quarter of items are candidates, the default recommendation is routing: keep most items on the cheaper tool pipeline.",
+  "lab_4_2_fixed_subset": [
+    "item-016",
+    "item-017",
+    "item-018",
+    "item-019",
+    "item-020",
+    "item-021",
+    "item-022",
+    "item-023",
+    "item-024",
+    "item-025"
+  ]
+}

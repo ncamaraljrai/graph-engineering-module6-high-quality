@@ -1,0 +1,26 @@
+{
+  "step": {
+    "id": "s0",
+    "description": "Identify the code's risk surface before selecting evidence.",
+    "tool": null,
+    "depends_on": [],
+    "produces": "risk_scope",
+    "success_criterion": "risk_scope names at least one concrete review focus",
+    "requires": [
+      "code"
+    ]
+  },
+  "artifact": {
+    "step_id": "s0",
+    "status": "success",
+    "produced_name": "risk_scope",
+    "produced_value": "control-flow",
+    "summary": "Risk scope: control-flow",
+    "success_criterion": "risk_scope names at least one concrete review focus",
+    "criterion_met": true,
+    "tool_name": null,
+    "attempt": 1
+  },
+  "success_criterion_checked": true,
+  "remaining_task_budget": 24000
+}

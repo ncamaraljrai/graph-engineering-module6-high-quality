@@ -1,0 +1,30 @@
+{
+  "iteration": 2,
+  "generator_artifact": {
+    "output": "{\"findings\": [{\"line\": 4, \"category\": \"tls_verification_disabled\", \"severity\": \"high\", \"rationale\": \"TLS verification disabled\"}]}",
+    "assumptions": [
+      "Inputs are trusted unless the supplied source contains explicit evidence of hostile-input handling requirements."
+    ],
+    "unresolved": [],
+    "trace_id": "runs/full-traces/item-019/generator-2.json"
+  },
+  "generator_gate": {
+    "valid": true,
+    "violations": []
+  },
+  "critic_artifact": {
+    "defects": [],
+    "decision": "accept",
+    "rationale": "No additional verified defect was found under this critic stance.",
+    "trace_id": "runs/full-traces/item-019/critic-2-adv.json",
+    "rejected_assumptions": [
+      "Inputs are trusted unless the supplied source contains explicit evidence of hostile-input handling requirements."
+    ],
+    "revision_instructions": []
+  },
+  "critic_gate": {
+    "valid": true,
+    "violations": []
+  },
+  "score": 1.0
+}

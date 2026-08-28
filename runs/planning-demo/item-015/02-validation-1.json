@@ -1,0 +1,6 @@
+{
+  "valid": false,
+  "violations": [
+    "step_bound: plan has 7 steps; maximum is 6"
+  ]
+}

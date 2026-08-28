@@ -1,0 +1,19 @@
+{
+  "same_10_items_for_both_variants": [
+    "item-016",
+    "item-017",
+    "item-018",
+    "item-019",
+    "item-020",
+    "item-021",
+    "item-022",
+    "item-023",
+    "item-024",
+    "item-025"
+  ],
+  "naive_reexecution_fraction": 0.16666666666666666,
+  "estimated_context_token_duplication": 5148,
+  "estimated_context_token_duplication_fraction": 0.10135653954440747,
+  "duplicated_step_different_result_observed": false,
+  "correctness_hazard_note": "No divergent duplicated result occurred in this deterministic run; the side-effect counter still proves duplicate execution. In a non-deterministic external system, re-execution is also a correctness hazard."
+}

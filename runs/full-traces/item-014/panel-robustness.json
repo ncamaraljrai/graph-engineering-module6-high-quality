@@ -1,0 +1,12 @@
+{
+  "role": "robustness",
+  "full_evidence": [
+    {
+      "line": 5,
+      "category": "authz_bypass",
+      "severity": "critical",
+      "message": "record is returned without authorization check"
+    }
+  ],
+  "role_filtered_findings": []
+}

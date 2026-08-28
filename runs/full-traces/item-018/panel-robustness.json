@@ -1,0 +1,12 @@
+{
+  "role": "robustness",
+  "full_evidence": [
+    {
+      "line": 4,
+      "category": "cache_key_scope",
+      "severity": "critical",
+      "message": "tenant id omitted from cache key"
+    }
+  ],
+  "role_filtered_findings": []
+}

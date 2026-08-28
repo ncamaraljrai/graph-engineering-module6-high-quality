@@ -1,0 +1,48 @@
+{
+  "measurement_status": "OFFLINE_PROTOCOL_DEMO",
+  "full_assistant_content_preserved": true,
+  "tool_results_single_user_message": true,
+  "tool_result_ids": [
+    "call_lint_001",
+    "call_file_002"
+  ],
+  "pause_turns": 1,
+  "final_text": "{\"findings\":[]}",
+  "steps": 3,
+  "tool_calls": [
+    {
+      "event": "tool_call",
+      "step": 1,
+      "name": "run_linter",
+      "arguments": {
+        "code": "def f(x):\n    return 1/x\n",
+        "profile": "all"
+      },
+      "tool_use_id": "call_lint_001",
+      "result_summary": "{'findings': [], 'parse_error': None}",
+      "confirmation": {
+        "accepted": true,
+        "verdict": "accept_empty",
+        "reason": "linter produced zero findings; empty was explicitly checked"
+      },
+      "tool_latency_ms": 0.782895999975608
+    },
+    {
+      "event": "tool_call",
+      "step": 1,
+      "name": "read_file",
+      "arguments": {
+        "path": "sample.py",
+        "encoding": "utf-8"
+      },
+      "tool_use_id": "call_file_002",
+      "result_summary": "{'path': 'sample.py', 'content': '# Safe local fixture used by the permission-boundary lab.\\ndef divide(a, b):\\n    return a / b\\n', 'chars': 93, 'truncated': False}",
+      "confirmation": {
+        "accepted": true,
+        "verdict": "accept",
+        "reason": "file exists, is non-empty, and is not truncated"
+      },
+      "tool_latency_ms": 0.10909400003811243
+    }
+  ]
+}

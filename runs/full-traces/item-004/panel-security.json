@@ -1,0 +1,12 @@
+{
+  "role": "security",
+  "full_evidence": [
+    {
+      "line": 2,
+      "category": "division_by_zero",
+      "severity": "high",
+      "message": "division has no zero-denominator guard"
+    }
+  ],
+  "role_filtered_findings": []
+}

@@ -1,0 +1,138 @@
+{
+  "measurement_status": "OFFLINE_CONTROLLED_GATED_CHAIN",
+  "warning": "Four plausible risk-classification omissions are deliberately injected to measure visible-early vs silent-late behavior. Scores and gates are actual deterministic execution; cost units are relative, not USD.",
+  "n": 25,
+  "ungated": {
+    "mean_score": 0.8,
+    "items_gate_would_fire": 4,
+    "gate_firing_ids": [
+      "item-005",
+      "item-013",
+      "item-022",
+      "item-024"
+    ],
+    "confident_outputs_on_gate_items": 4,
+    "explicit_failures": 0,
+    "fallback_count": 0,
+    "mean_latency_ms_local": 0.44734308001352474,
+    "relative_cost_units": 75.0
+  },
+  "gated": {
+    "mean_score": 0.88,
+    "items_gate_would_fire": 4,
+    "gate_firing_ids": [
+      "item-005",
+      "item-013",
+      "item-022",
+      "item-024"
+    ],
+    "confident_outputs_on_gate_items": 4,
+    "explicit_failures": 0,
+    "fallback_count": 4,
+    "mean_latency_ms_local": 0.3281094400017537,
+    "relative_cost_units": 79.0
+  },
+  "silent_late_failures": 3,
+  "silent_late_failure_rate_full_set": 0.12,
+  "silent_late_failure_rate_among_gate_items": 0.75,
+  "silent_late_case_ids": [
+    "item-005",
+    "item-022",
+    "item-024"
+  ],
+  "items_rescued_by_fallback": 2,
+  "rescued_case_ids": [
+    "item-005",
+    "item-022"
+  ],
+  "worked_example": {
+    "case_id": "item-005",
+    "input": {
+      "file_name": "users.py",
+      "code": "def find_user(conn, name):\n    sql = f\"SELECT * FROM users WHERE name = '{name}'\"\n    return conn.execute(sql).fetchall()"
+    },
+    "ungated_trace": [
+      {
+        "stage": "parse_source",
+        "output": {
+          "file_name": "users.py",
+          "line_count": 3,
+          "lines": [
+            {
+              "number": 1,
+              "text": "def find_user(conn, name):"
+            },
+            {
+              "number": 2,
+              "text": "    sql = f\"SELECT * FROM users WHERE name = '{name}'\""
+            },
+            {
+              "number": 3,
+              "text": "    return conn.execute(sql).fetchall()"
+            }
+          ],
+          "source_sha256": "77b78d83a2989c7115db7c914d9a7aa54a2d625c8b542a5cde2b556df0f1d002"
+        },
+        "gate": {
+          "gate": "parse_to_risk",
+          "passed": true,
+          "violations": [],
+          "fallback": "retry_parse_with_specific_complaint"
+        }
+      },
+      {
+        "stage": "identify_risk_areas",
+        "output": {
+          "source_sha256": "77b78d83a2989c7115db7c914d9a7aa54a2d625c8b542a5cde2b556df0f1d002",
+          "areas": [
+            {
+              "id": "area-correctness",
+              "kind": "correctness",
+              "cue_lines": [
+                1
+              ],
+              "rationale": "Controlled plausible-but-incomplete risk classification."
+            }
+          ]
+        },
+        "gate": {
+          "gate": "risk_to_review",
+          "passed": false,
+          "violations": [
+            "semantic: source has security cues at lines [2] but route omitted security"
+          ],
+          "fallback": "escalate_to_broad_all_profile"
+        }
+      },
+      {
+        "stage": "review_areas",
+        "output": {
+          "source_sha256": "77b78d83a2989c7115db7c914d9a7aa54a2d625c8b542a5cde2b556df0f1d002",
+          "reviewed_area_ids": [
+            "area-correctness"
+          ],
+          "findings": [],
+          "status": "complete",
+          "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+        },
+        "gate": {
+          "gate": "review_to_rank",
+          "passed": true,
+          "violations": [],
+          "fallback": "degrade_explicitly_or_fail"
+        }
+      }
+    ],
+    "gate_complaint": [
+      [
+        "semantic: source has security cues at lines [2] but route omitted security"
+      ]
+    ],
+    "ungated_final_output": "{\"findings\": []}",
+    "ungated_score": 0.0,
+    "gated_final_output": "{\"findings\": [{\"line\": 2, \"category\": \"sql_injection\", \"severity\": \"critical\", \"rationale\": \"SQL query interpolates input\"}]}",
+    "gated_score": 1.0
+  },
+  "live_cost_usd": null,
+  "live_cache_read_input_tokens_by_stage": null
+}

@@ -1,0 +1,97 @@
+{
+  "case_id": "item-001",
+  "mode": "ungated",
+  "output": "{\"findings\": [{\"line\": 2, \"category\": \"index_error\", \"severity\": \"high\", \"rationale\": \"loop bound can index one past the intended range\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 2,
+        "category": "index_error",
+        "severity": "high",
+        "rationale": "loop bound can index one past the intended range"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 2.493284000024687,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "bounds.py",
+        "line_count": 2,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def first_n(items, n):"
+          },
+          {
+            "number": 2,
+            "text": "    return [items[i] for i in range(n + 1)]"
+          }
+        ],
+        "source_sha256": "46183423390e6bc98c9efa37efebbb3bfcff4e05c9708296109a61fe82c72bbe"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "46183423390e6bc98c9efa37efebbb3bfcff4e05c9708296109a61fe82c72bbe",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              2
+            ],
+            "rationale": "Static cues indicate correctness review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "46183423390e6bc98c9efa37efebbb3bfcff4e05c9708296109a61fe82c72bbe",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [
+          {
+            "line": 2,
+            "category": "index_error",
+            "severity": "high",
+            "rationale": "loop bound can index one past the intended range",
+            "source_area": "robustness"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

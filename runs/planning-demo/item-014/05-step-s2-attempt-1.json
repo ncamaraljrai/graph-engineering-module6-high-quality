@@ -1,0 +1,29 @@
+{
+  "step": {
+    "id": "s2",
+    "description": "Validate relevance, line location, and duplicate evidence.",
+    "tool": null,
+    "depends_on": [
+      "s1"
+    ],
+    "produces": "verified_findings",
+    "success_criterion": "all retained findings cite valid lines and pass relevance checks",
+    "requires": [
+      "code",
+      "lint_findings"
+    ]
+  },
+  "artifact": {
+    "step_id": "s2",
+    "status": "success",
+    "produced_name": "verified_findings",
+    "produced_value": "[{\"line\": 5, \"category\": \"authz_bypass\", \"severity\": \"critical\", \"message\": \"record is returned without authorization check\"}]",
+    "summary": "Confirmed 1 finding(s) after evidence checks.",
+    "success_criterion": "all retained findings cite valid lines and pass relevance checks",
+    "criterion_met": true,
+    "tool_name": null,
+    "attempt": 1
+  },
+  "success_criterion_checked": true,
+  "remaining_task_budget": 24000
+}

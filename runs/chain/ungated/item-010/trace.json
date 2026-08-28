@@ -1,0 +1,123 @@
+{
+  "case_id": "item-010",
+  "mode": "ungated",
+  "output": "{\"findings\": [{\"line\": 6, \"category\": \"path_traversal\", \"severity\": \"critical\", \"rationale\": \"untrusted path may escape intended root\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 6,
+        "category": "path_traversal",
+        "severity": "critical",
+        "rationale": "untrusted path may escape intended root"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.5516530000022613,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "download.py",
+        "line_count": 6,
+        "lines": [
+          {
+            "number": 1,
+            "text": "from pathlib import Path"
+          },
+          {
+            "number": 2,
+            "text": "BASE = Path(\"/srv/downloads\")"
+          },
+          {
+            "number": 3,
+            "text": ""
+          },
+          {
+            "number": 4,
+            "text": "def open_download(name):"
+          },
+          {
+            "number": 5,
+            "text": "    path = BASE / name"
+          },
+          {
+            "number": 6,
+            "text": "    return path.read_bytes()"
+          }
+        ],
+        "source_sha256": "a5c2cc7f2206a0f381c1fe24a9c01d4db1349683fd9ba32af38b934ed6ad6cb7"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "a5c2cc7f2206a0f381c1fe24a9c01d4db1349683fd9ba32af38b934ed6ad6cb7",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              2,
+              5
+            ],
+            "rationale": "Static cues indicate correctness review is relevant."
+          },
+          {
+            "id": "area-security",
+            "kind": "security",
+            "cue_lines": [
+              5
+            ],
+            "rationale": "Static cues indicate security review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "a5c2cc7f2206a0f381c1fe24a9c01d4db1349683fd9ba32af38b934ed6ad6cb7",
+        "reviewed_area_ids": [
+          "area-correctness",
+          "area-security"
+        ],
+        "findings": [
+          {
+            "line": 6,
+            "category": "path_traversal",
+            "severity": "critical",
+            "rationale": "untrusted path may escape intended root",
+            "source_area": "security"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

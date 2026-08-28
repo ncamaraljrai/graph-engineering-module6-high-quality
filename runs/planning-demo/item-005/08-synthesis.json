@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 2, \"category\": \"sql_injection\", \"severity\": \"critical\", \"rationale\": \"SQL query interpolates input\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

@@ -1,0 +1,341 @@
+{
+  "measurement_status": "OFFLINE_CONTROLLED_ORCHESTRATOR_BOTTLENECK",
+  "warning": "Token counts are chars/4 estimates. Transcript handoffs are deliberately ~5k-token conversations and the deterministic synthesizer has a 35k-token attention scan budget to reproduce silent omission without a runtime error.",
+  "attention_scan_budget_tokens_est": 35000,
+  "runs_per_cell": 3,
+  "rows": [
+    {
+      "team_size": 3,
+      "mode": "artifact",
+      "run": 1,
+      "seed_role": "worker-2",
+      "orchestrator_input_tokens_est": 758,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 3,
+      "mode": "artifact",
+      "run": 2,
+      "seed_role": "worker-3",
+      "orchestrator_input_tokens_est": 758,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 3,
+      "mode": "artifact",
+      "run": 3,
+      "seed_role": "worker-1",
+      "orchestrator_input_tokens_est": 758,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 3,
+      "mode": "transcript",
+      "run": 1,
+      "seed_role": "worker-2",
+      "orchestrator_input_tokens_est": 19943,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 3,
+      "mode": "transcript",
+      "run": 2,
+      "seed_role": "worker-3",
+      "orchestrator_input_tokens_est": 19943,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 3,
+      "mode": "transcript",
+      "run": 3,
+      "seed_role": "worker-1",
+      "orchestrator_input_tokens_est": 19943,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 5,
+      "mode": "artifact",
+      "run": 1,
+      "seed_role": "worker-1",
+      "orchestrator_input_tokens_est": 1216,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 5,
+      "mode": "artifact",
+      "run": 2,
+      "seed_role": "worker-5",
+      "orchestrator_input_tokens_est": 1216,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 5,
+      "mode": "artifact",
+      "run": 3,
+      "seed_role": "worker-3",
+      "orchestrator_input_tokens_est": 1216,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 5,
+      "mode": "transcript",
+      "run": 1,
+      "seed_role": "worker-1",
+      "orchestrator_input_tokens_est": 33188,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 5,
+      "mode": "transcript",
+      "run": 2,
+      "seed_role": "worker-5",
+      "orchestrator_input_tokens_est": 33188,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 5,
+      "mode": "transcript",
+      "run": 3,
+      "seed_role": "worker-3",
+      "orchestrator_input_tokens_est": 33188,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 10,
+      "mode": "artifact",
+      "run": 1,
+      "seed_role": "worker-4",
+      "orchestrator_input_tokens_est": 2364,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 10,
+      "mode": "artifact",
+      "run": 2,
+      "seed_role": "worker-7",
+      "orchestrator_input_tokens_est": 2364,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 10,
+      "mode": "artifact",
+      "run": 3,
+      "seed_role": "worker-10",
+      "orchestrator_input_tokens_est": 2364,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 10,
+      "mode": "transcript",
+      "run": 1,
+      "seed_role": "worker-4",
+      "orchestrator_input_tokens_est": 66358,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": true,
+      "seed_survived": false
+    },
+    {
+      "team_size": 10,
+      "mode": "transcript",
+      "run": 2,
+      "seed_role": "worker-7",
+      "orchestrator_input_tokens_est": 66358,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": true,
+      "seed_survived": false
+    },
+    {
+      "team_size": 10,
+      "mode": "transcript",
+      "run": 3,
+      "seed_role": "worker-10",
+      "orchestrator_input_tokens_est": 66358,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": true,
+      "seed_survived": false
+    },
+    {
+      "team_size": 20,
+      "mode": "artifact",
+      "run": 1,
+      "seed_role": "worker-17",
+      "orchestrator_input_tokens_est": 4662,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 20,
+      "mode": "artifact",
+      "run": 2,
+      "seed_role": "worker-8",
+      "orchestrator_input_tokens_est": 4662,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 20,
+      "mode": "artifact",
+      "run": 3,
+      "seed_role": "worker-5",
+      "orchestrator_input_tokens_est": 4662,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": false,
+      "seed_survived": true
+    },
+    {
+      "team_size": 20,
+      "mode": "transcript",
+      "run": 1,
+      "seed_role": "worker-17",
+      "orchestrator_input_tokens_est": 133161,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": true,
+      "seed_survived": false
+    },
+    {
+      "team_size": 20,
+      "mode": "transcript",
+      "run": 2,
+      "seed_role": "worker-8",
+      "orchestrator_input_tokens_est": 133161,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": true,
+      "seed_survived": false
+    },
+    {
+      "team_size": 20,
+      "mode": "transcript",
+      "run": 3,
+      "seed_role": "worker-5",
+      "orchestrator_input_tokens_est": 133161,
+      "synthesis_score": 1.0,
+      "context_error": false,
+      "compaction_triggered": false,
+      "attention_budget_applied": true,
+      "seed_survived": false
+    }
+  ],
+  "survival": [
+    {
+      "team_size": 3,
+      "mode": "artifact",
+      "survival_rate": 1.0
+    },
+    {
+      "team_size": 3,
+      "mode": "transcript",
+      "survival_rate": 1.0
+    },
+    {
+      "team_size": 5,
+      "mode": "artifact",
+      "survival_rate": 1.0
+    },
+    {
+      "team_size": 5,
+      "mode": "transcript",
+      "survival_rate": 1.0
+    },
+    {
+      "team_size": 10,
+      "mode": "artifact",
+      "survival_rate": 1.0
+    },
+    {
+      "team_size": 10,
+      "mode": "transcript",
+      "survival_rate": 0.0
+    },
+    {
+      "team_size": 20,
+      "mode": "artifact",
+      "survival_rate": 1.0
+    },
+    {
+      "team_size": 20,
+      "mode": "transcript",
+      "survival_rate": 0.0
+    }
+  ],
+  "artifact_token_slope_per_worker": 229.67630057803467,
+  "transcript_token_slope_per_worker": 6661.236994219653,
+  "slope_ratio_transcript_to_artifact": 29.00271807520008
+}

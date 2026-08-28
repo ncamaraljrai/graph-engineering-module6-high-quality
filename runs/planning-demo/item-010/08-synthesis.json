@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 6, \"category\": \"path_traversal\", \"severity\": \"critical\", \"rationale\": \"untrusted path may escape intended root\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

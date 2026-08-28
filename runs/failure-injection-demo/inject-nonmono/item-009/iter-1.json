@@ -1,0 +1,46 @@
+{
+  "case_id": "item-009",
+  "iteration": 1,
+  "draft": "{\"findings\": [{\"line\": 6, \"category\": \"race_condition\", \"severity\": \"high\", \"rationale\": \"Concrete defect at line 6; it can produce incorrect or unsafe behavior under the triggering condition.\"}]}",
+  "gate_result": {
+    "passed": true,
+    "violations": [],
+    "new_regressions_vs_previous": []
+  },
+  "critique": {
+    "satisfactory": false,
+    "issues": [
+      {
+        "location": "overall review",
+        "observation": "Rewrite the otherwise-correct review for a different presentation style.",
+        "rubric_criterion": "DF5",
+        "severity": "minor"
+      }
+    ],
+    "revision_instructions": [
+      "Restructure the review and reconsider the finding wording."
+    ]
+  },
+  "score": 1.0,
+  "stopping_decision": "continue",
+  "usage_so_far": [
+    {
+      "label": "generate",
+      "input_tokens": 128,
+      "output_tokens": 45,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.4
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 123,
+      "output_tokens": 52,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.0
+    }
+  ]
+}

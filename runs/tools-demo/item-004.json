@@ -1,0 +1,29 @@
+{
+  "measurement_status": "OFFLINE_TOOL_DEMO",
+  "case_id": "item-004",
+  "tool_call": {
+    "name": "run_linter",
+    "arguments": {
+      "profile": "all"
+    },
+    "result": {
+      "findings": [
+        {
+          "line": 2,
+          "category": "division_by_zero",
+          "severity": "high",
+          "message": "division has no zero-denominator guard"
+        }
+      ],
+      "parse_error": null
+    },
+    "confirmation": {
+      "accepted": true,
+      "verdict": "accept",
+      "reason": "non-empty linter findings validated"
+    },
+    "latency_ms": 0.08063100040089921
+  },
+  "draft": "{\"findings\": [{\"line\": 2, \"category\": \"division_by_zero\", \"severity\": \"high\", \"rationale\": \"division has no zero-denominator guard\"}]}",
+  "score": 1.0
+}

@@ -1,0 +1,35 @@
+{
+  "measurement_status": "OFFLINE_TOOL_DEMO",
+  "case_id": "item-019",
+  "tool_call": {
+    "name": "run_linter",
+    "arguments": {
+      "profile": "all"
+    },
+    "result": {
+      "findings": [
+        {
+          "line": 4,
+          "category": "tls_verification_disabled",
+          "severity": "high",
+          "message": "TLS verification disabled"
+        },
+        {
+          "line": 4,
+          "category": "ssrf",
+          "severity": "critical",
+          "message": "server fetches arbitrary supplied URL"
+        }
+      ],
+      "parse_error": null
+    },
+    "confirmation": {
+      "accepted": true,
+      "verdict": "accept",
+      "reason": "non-empty linter findings validated"
+    },
+    "latency_ms": 0.1052180000442604
+  },
+  "draft": "{\"findings\": [{\"line\": 4, \"category\": \"tls_verification_disabled\", \"severity\": \"high\", \"rationale\": \"TLS verification disabled\"}, {\"line\": 4, \"category\": \"ssrf\", \"severity\": \"critical\", \"rationale\": \"server fetches arbitrary supplied URL\"}]}",
+  "score": 0.666667
+}

@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 1, \"category\": \"missing_return\", \"severity\": \"medium\", \"rationale\": \"function computes/prints a value but returns None\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

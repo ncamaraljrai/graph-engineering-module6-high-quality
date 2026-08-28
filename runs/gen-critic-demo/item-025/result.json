@@ -1,0 +1,15 @@
+{
+  "case_id": "item-025",
+  "best_output": "{\"findings\": [{\"line\": 7, \"category\": \"pagination_loss\", \"severity\": \"high\", \"rationale\": \"final short page is discarded before append\"}]}",
+  "best_score": 1.0,
+  "best_iteration": 1,
+  "iterations": 1,
+  "accept_at_1": true,
+  "blocking_defects_found": 0,
+  "assumptions_declared": 1,
+  "assumptions_rejected": 0,
+  "gate_failure_rate": 0.0,
+  "scores": [
+    1.0
+  ]
+}

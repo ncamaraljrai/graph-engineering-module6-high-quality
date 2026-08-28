@@ -1,0 +1,61 @@
+{
+  "case_id": "item-025",
+  "best_draft": "{\"findings\": [{\"line\": 7, \"category\": \"pagination_loss\", \"severity\": \"high\", \"rationale\": \"Concrete defect at line 7; it can produce incorrect or unsafe behavior under the triggering condition.\"}]}",
+  "best_score": 1.0,
+  "best_iteration": 1,
+  "returned_iteration": 1,
+  "final_draft": "{\"findings\": [{\"line\": 7, \"category\": \"pagination_loss\", \"severity\": \"high\", \"rationale\": \"Concrete defect at line 7; it can produce incorrect or unsafe behavior under the triggering condition.\"}]}",
+  "final_score": 1.0,
+  "termination_reason": "satisfaction-at-2",
+  "reflection_iterations": 2,
+  "mechanical_retries": 0,
+  "gate_checks": 2,
+  "gate_failures": 0,
+  "non_monotonic": false,
+  "per_iteration_scores": [
+    0.0,
+    1.0
+  ],
+  "usages": [
+    {
+      "label": "generate",
+      "input_tokens": 126,
+      "output_tokens": 60,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.2
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 121,
+      "output_tokens": 50,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.3
+    },
+    {
+      "label": "revise",
+      "input_tokens": 131,
+      "output_tokens": 60,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.3
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 122,
+      "output_tokens": 51,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.4
+    }
+  ],
+  "total_cost_usd": 0.0,
+  "input_tokens": 500,
+  "output_tokens": 221,
+  "cached_tokens": 800
+}

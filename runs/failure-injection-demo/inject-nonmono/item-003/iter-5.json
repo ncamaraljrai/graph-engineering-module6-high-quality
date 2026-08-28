@@ -1,0 +1,118 @@
+{
+  "case_id": "item-003",
+  "iteration": 5,
+  "draft": "{\"findings\": [{\"line\": 1, \"category\": \"missing_return\", \"severity\": \"medium\", \"rationale\": \"Concrete defect at line 1; it can produce incorrect or unsafe behavior under the triggering condition.\"}]}",
+  "gate_result": {
+    "passed": true,
+    "violations": [],
+    "new_regressions_vs_previous": []
+  },
+  "critique": {
+    "satisfactory": true,
+    "issues": [],
+    "revision_instructions": []
+  },
+  "score": 1.0,
+  "stopping_decision": "satisfaction-at-5",
+  "usage_so_far": [
+    {
+      "label": "generate",
+      "input_tokens": 122,
+      "output_tokens": 56,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.3
+    },
+    {
+      "label": "mechanical_retry",
+      "input_tokens": 133,
+      "output_tokens": 50,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.4
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 140,
+      "output_tokens": 46,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.4
+    },
+    {
+      "label": "revise",
+      "input_tokens": 127,
+      "output_tokens": 56,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.4
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 141,
+      "output_tokens": 47,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.0
+    },
+    {
+      "label": "revise",
+      "input_tokens": 128,
+      "output_tokens": 57,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.0
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 142,
+      "output_tokens": 48,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.1
+    },
+    {
+      "label": "revise",
+      "input_tokens": 129,
+      "output_tokens": 58,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.1
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 120,
+      "output_tokens": 49,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.2
+    },
+    {
+      "label": "revise",
+      "input_tokens": 130,
+      "output_tokens": 59,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.2
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 121,
+      "output_tokens": 50,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 200,
+      "cost_usd": 0.0,
+      "latency_ms": 1.3
+    }
+  ]
+}

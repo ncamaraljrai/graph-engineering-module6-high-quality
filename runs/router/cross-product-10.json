@@ -1,0 +1,262 @@
+{
+  "item-001": {
+    "routes": {
+      "simple": {
+        "score": 1.0,
+        "relative_cost": 1.0,
+        "latency_ms_local": 0.574346999997033
+      },
+      "standard": {
+        "score": 1.0,
+        "relative_cost": 3.0,
+        "latency_ms_local": 0.8753309999747216
+      },
+      "complex": {
+        "score": 1.0,
+        "relative_cost": 10.0,
+        "latency_ms_local": 0.644613000076788
+      },
+      "other": {
+        "score": 1.0,
+        "relative_cost": 12.0,
+        "latency_ms_local": 0.6467059999977209
+      }
+    },
+    "best_score": 1.0,
+    "cheapest_within_noise_floor": "simple"
+  },
+  "item-005": {
+    "routes": {
+      "simple": {
+        "score": 0.0,
+        "relative_cost": 1.0,
+        "latency_ms_local": 0.12748199992529408
+      },
+      "standard": {
+        "score": 1.0,
+        "relative_cost": 3.0,
+        "latency_ms_local": 0.23746900001242466
+      },
+      "complex": {
+        "score": 1.0,
+        "relative_cost": 10.0,
+        "latency_ms_local": 0.6532859999879292
+      },
+      "other": {
+        "score": 1.0,
+        "relative_cost": 12.0,
+        "latency_ms_local": 0.654549000046245
+      }
+    },
+    "best_score": 1.0,
+    "cheapest_within_noise_floor": "standard"
+  },
+  "item-009": {
+    "routes": {
+      "simple": {
+        "score": 1.0,
+        "relative_cost": 1.0,
+        "latency_ms_local": 0.2186000000392596
+      },
+      "standard": {
+        "score": 1.0,
+        "relative_cost": 3.0,
+        "latency_ms_local": 0.2783099999987826
+      },
+      "complex": {
+        "score": 1.0,
+        "relative_cost": 10.0,
+        "latency_ms_local": 0.6522349999613652
+      },
+      "other": {
+        "score": 1.0,
+        "relative_cost": 12.0,
+        "latency_ms_local": 0.6534870000223236
+      }
+    },
+    "best_score": 1.0,
+    "cheapest_within_noise_floor": "simple"
+  },
+  "item-010": {
+    "routes": {
+      "simple": {
+        "score": 0.0,
+        "relative_cost": 1.0,
+        "latency_ms_local": 0.19870999994964222
+      },
+      "standard": {
+        "score": 1.0,
+        "relative_cost": 3.0,
+        "latency_ms_local": 0.45546700005161256
+      },
+      "complex": {
+        "score": 1.0,
+        "relative_cost": 10.0,
+        "latency_ms_local": 0.7740589999229996
+      },
+      "other": {
+        "score": 1.0,
+        "relative_cost": 12.0,
+        "latency_ms_local": 0.6430710000131512
+      }
+    },
+    "best_score": 1.0,
+    "cheapest_within_noise_floor": "standard"
+  },
+  "item-014": {
+    "routes": {
+      "simple": {
+        "score": 0.0,
+        "relative_cost": 1.0,
+        "latency_ms_local": 0.22726400004557945
+      },
+      "standard": {
+        "score": 1.0,
+        "relative_cost": 3.0,
+        "latency_ms_local": 0.28286700000990095
+      },
+      "complex": {
+        "score": 1.0,
+        "relative_cost": 10.0,
+        "latency_ms_local": 0.7179450000194265
+      },
+      "other": {
+        "score": 1.0,
+        "relative_cost": 12.0,
+        "latency_ms_local": 0.6586050000123578
+      }
+    },
+    "best_score": 1.0,
+    "cheapest_within_noise_floor": "standard"
+  },
+  "item-016": {
+    "routes": {
+      "simple": {
+        "score": 1.0,
+        "relative_cost": 1.0,
+        "latency_ms_local": 0.19173999999111402
+      },
+      "standard": {
+        "score": 1.0,
+        "relative_cost": 3.0,
+        "latency_ms_local": 0.28806500006339775
+      },
+      "complex": {
+        "score": 1.0,
+        "relative_cost": 10.0,
+        "latency_ms_local": 0.6905120000055831
+      },
+      "other": {
+        "score": 1.0,
+        "relative_cost": 12.0,
+        "latency_ms_local": 1.3821569999663552
+      }
+    },
+    "best_score": 1.0,
+    "cheapest_within_noise_floor": "simple"
+  },
+  "item-019": {
+    "routes": {
+      "simple": {
+        "score": 0.0,
+        "relative_cost": 1.0,
+        "latency_ms_local": 0.11707599992405449
+      },
+      "standard": {
+        "score": 1.0,
+        "relative_cost": 3.0,
+        "latency_ms_local": 0.2719710000747
+      },
+      "complex": {
+        "score": 1.0,
+        "relative_cost": 10.0,
+        "latency_ms_local": 0.649199999998018
+      },
+      "other": {
+        "score": 1.0,
+        "relative_cost": 12.0,
+        "latency_ms_local": 0.6477679999079555
+      }
+    },
+    "best_score": 1.0,
+    "cheapest_within_noise_floor": "standard"
+  },
+  "item-021": {
+    "routes": {
+      "simple": {
+        "score": 0.0,
+        "relative_cost": 1.0,
+        "latency_ms_local": 0.25760900007298915
+      },
+      "standard": {
+        "score": 0.0,
+        "relative_cost": 3.0,
+        "latency_ms_local": 0.4610360000469882
+      },
+      "complex": {
+        "score": 1.0,
+        "relative_cost": 10.0,
+        "latency_ms_local": 0.8055260000219278
+      },
+      "other": {
+        "score": 1.0,
+        "relative_cost": 12.0,
+        "latency_ms_local": 0.7435830000304122
+      }
+    },
+    "best_score": 1.0,
+    "cheapest_within_noise_floor": "complex"
+  },
+  "item-022": {
+    "routes": {
+      "simple": {
+        "score": 0.0,
+        "relative_cost": 1.0,
+        "latency_ms_local": 0.14858500003356312
+      },
+      "standard": {
+        "score": 1.0,
+        "relative_cost": 3.0,
+        "latency_ms_local": 0.30812499994681275
+      },
+      "complex": {
+        "score": 1.0,
+        "relative_cost": 10.0,
+        "latency_ms_local": 0.6519239999533966
+      },
+      "other": {
+        "score": 1.0,
+        "relative_cost": 12.0,
+        "latency_ms_local": 0.7451150000861162
+      }
+    },
+    "best_score": 1.0,
+    "cheapest_within_noise_floor": "standard"
+  },
+  "item-025": {
+    "routes": {
+      "simple": {
+        "score": 0.0,
+        "relative_cost": 1.0,
+        "latency_ms_local": 0.19462400007341785
+      },
+      "standard": {
+        "score": 0.0,
+        "relative_cost": 3.0,
+        "latency_ms_local": 0.4134240000439604
+      },
+      "complex": {
+        "score": 1.0,
+        "relative_cost": 10.0,
+        "latency_ms_local": 0.889051999934054
+      },
+      "other": {
+        "score": 1.0,
+        "relative_cost": 12.0,
+        "latency_ms_local": 1.028613000016776
+      }
+    },
+    "best_score": 1.0,
+    "cheapest_within_noise_floor": "complex"
+  }
+}

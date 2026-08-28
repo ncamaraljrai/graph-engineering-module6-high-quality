@@ -1,0 +1,19 @@
+{
+  "role": "robustness",
+  "full_evidence": [
+    {
+      "line": 5,
+      "category": "toctou",
+      "severity": "high",
+      "message": "check and use are separate operations"
+    }
+  ],
+  "role_filtered_findings": [
+    {
+      "line": 5,
+      "category": "toctou",
+      "severity": "high",
+      "message": "check and use are separate operations"
+    }
+  ]
+}

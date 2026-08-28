@@ -1,0 +1,118 @@
+{
+  "case_id": "item-018",
+  "mode": "gated",
+  "output": "{\"findings\": [{\"line\": 4, \"category\": \"cache_key_scope\", \"severity\": \"critical\", \"rationale\": \"tenant id omitted from cache key\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 4,
+        "category": "cache_key_scope",
+        "severity": "critical",
+        "rationale": "tenant id omitted from cache key"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.362718000019413,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "tenant_cache.py",
+        "line_count": 7,
+        "lines": [
+          {
+            "number": 1,
+            "text": "CACHE = {}"
+          },
+          {
+            "number": 2,
+            "text": ""
+          },
+          {
+            "number": 3,
+            "text": "def get_profile(tenant_id, user_id, loader):"
+          },
+          {
+            "number": 4,
+            "text": "    key = user_id"
+          },
+          {
+            "number": 5,
+            "text": "    if key not in CACHE:"
+          },
+          {
+            "number": 6,
+            "text": "        CACHE[key] = loader(tenant_id, user_id)"
+          },
+          {
+            "number": 7,
+            "text": "    return CACHE[key]"
+          }
+        ],
+        "source_sha256": "872f77a7e2d5e58160cfa5355df951d779b730172ea9381783cc51c3fb766ec8"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "872f77a7e2d5e58160cfa5355df951d779b730172ea9381783cc51c3fb766ec8",
+        "areas": [
+          {
+            "id": "area-security",
+            "kind": "security",
+            "cue_lines": [
+              3,
+              6
+            ],
+            "rationale": "Static cues indicate security review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "872f77a7e2d5e58160cfa5355df951d779b730172ea9381783cc51c3fb766ec8",
+        "reviewed_area_ids": [
+          "area-security"
+        ],
+        "findings": [
+          {
+            "line": 4,
+            "category": "cache_key_scope",
+            "severity": "critical",
+            "rationale": "tenant id omitted from cache key",
+            "source_area": "security"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

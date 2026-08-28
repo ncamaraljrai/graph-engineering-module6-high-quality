@@ -1,0 +1,28 @@
+{
+  "role": "generator",
+  "iteration": 1,
+  "tool": "run_linter",
+  "profile": "basic",
+  "raw_tool_result": {
+    "findings": [
+      {
+        "line": 4,
+        "category": "n_plus_one",
+        "severity": "medium",
+        "message": "query executed inside loop"
+      }
+    ],
+    "parse_error": null
+  },
+  "refined_findings": [
+    {
+      "line": 4,
+      "category": "n_plus_one",
+      "severity": "medium",
+      "message": "query executed inside loop"
+    }
+  ],
+  "assumptions": [
+    "Inputs are trusted unless the supplied source contains explicit evidence of hostile-input handling requirements."
+  ]
+}

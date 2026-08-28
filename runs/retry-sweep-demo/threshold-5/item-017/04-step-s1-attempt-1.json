@@ -1,0 +1,29 @@
+{
+  "step": {
+    "id": "s1",
+    "description": "Run deterministic static analysis for candidate defects.",
+    "tool": "run_linter",
+    "depends_on": [
+      "s0"
+    ],
+    "produces": "lint_findings",
+    "success_criterion": "linter result is confirmed and has a findings array",
+    "requires": [
+      "code",
+      "risk_scope"
+    ]
+  },
+  "artifact": {
+    "step_id": "s1",
+    "status": "failed",
+    "produced_name": "lint_findings",
+    "produced_value": "{\"error\": \"rate_limit\", \"message\": \"controlled failure injection\"}",
+    "summary": "Static-analysis tool was unavailable.",
+    "success_criterion": "linter result is confirmed and has a findings array",
+    "criterion_met": false,
+    "tool_name": "run_linter",
+    "attempt": 1
+  },
+  "success_criterion_checked": true,
+  "failure_count_for_step": 1
+}

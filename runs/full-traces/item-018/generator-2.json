@@ -1,0 +1,25 @@
+{
+  "role": "generator",
+  "iteration": 2,
+  "received_defects": [
+    {
+      "location": "line 4",
+      "observation": "Missing verified cache_key_scope defect: tenant id omitted from cache key.",
+      "rubric_criterion": "RQ6",
+      "severity": "blocking"
+    }
+  ],
+  "received_revision_instructions": [
+    "Add only the verified missing findings; preserve existing supported findings."
+  ],
+  "revised_output": {
+    "findings": [
+      {
+        "line": 4,
+        "category": "cache_key_scope",
+        "severity": "critical",
+        "rationale": "tenant id omitted from cache key"
+      }
+    ]
+  }
+}

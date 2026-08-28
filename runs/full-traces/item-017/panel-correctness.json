@@ -1,0 +1,19 @@
+{
+  "role": "correctness",
+  "full_evidence": [
+    {
+      "line": 4,
+      "category": "mutation_during_iteration",
+      "severity": "high",
+      "message": "dictionary mutated during iteration"
+    }
+  ],
+  "role_filtered_findings": [
+    {
+      "line": 4,
+      "category": "mutation_during_iteration",
+      "severity": "high",
+      "message": "dictionary mutated during iteration"
+    }
+  ]
+}

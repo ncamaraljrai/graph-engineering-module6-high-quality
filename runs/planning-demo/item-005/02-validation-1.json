@@ -1,0 +1,6 @@
+{
+  "valid": false,
+  "violations": [
+    "unknown_tool: step s1 requests 'query_magic_database'; registered tools are ['read_file', 'run_linter', 'run_tests']"
+  ]
+}

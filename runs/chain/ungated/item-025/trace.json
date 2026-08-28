@@ -1,0 +1,124 @@
+{
+  "case_id": "item-025",
+  "mode": "ungated",
+  "output": "{\"findings\": []}",
+  "ranked": {
+    "findings": [],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.5210670000224127,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "pagination.py",
+        "line_count": 10,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def fetch_all(api):"
+          },
+          {
+            "number": 2,
+            "text": "    page = 1"
+          },
+          {
+            "number": 3,
+            "text": "    rows = []"
+          },
+          {
+            "number": 4,
+            "text": "    while True:"
+          },
+          {
+            "number": 5,
+            "text": "        batch = api.fetch(page)"
+          },
+          {
+            "number": 6,
+            "text": "        if len(batch) < api.page_size:"
+          },
+          {
+            "number": 7,
+            "text": "            break"
+          },
+          {
+            "number": 8,
+            "text": "        rows.extend(batch)"
+          },
+          {
+            "number": 9,
+            "text": "        page += 1"
+          },
+          {
+            "number": 10,
+            "text": "    return rows"
+          }
+        ],
+        "source_sha256": "2a9ce5ce2f811aea93e4c59d9dd30d1308df96b51339e607189bdeda5005122e"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "2a9ce5ce2f811aea93e4c59d9dd30d1308df96b51339e607189bdeda5005122e",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              3
+            ],
+            "rationale": "Static cues indicate correctness review is relevant."
+          },
+          {
+            "id": "area-robustness",
+            "kind": "robustness",
+            "cue_lines": [
+              4,
+              6
+            ],
+            "rationale": "Static cues indicate robustness review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "2a9ce5ce2f811aea93e4c59d9dd30d1308df96b51339e607189bdeda5005122e",
+        "reviewed_area_ids": [
+          "area-correctness",
+          "area-robustness"
+        ],
+        "findings": [],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

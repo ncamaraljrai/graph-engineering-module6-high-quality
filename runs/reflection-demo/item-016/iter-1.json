@@ -1,0 +1,46 @@
+{
+  "case_id": "item-016",
+  "iteration": 1,
+  "draft": "{\"findings\": []}",
+  "gate_result": {
+    "passed": true,
+    "violations": [],
+    "new_regressions_vs_previous": []
+  },
+  "critique": {
+    "satisfactory": false,
+    "issues": [
+      {
+        "location": "line 5",
+        "observation": "A supported blocking_async defect is not identified.",
+        "rubric_criterion": "RQ6",
+        "severity": "major"
+      }
+    ],
+    "revision_instructions": [
+      "Add only the supported missing defect(s) with a concrete trigger."
+    ]
+  },
+  "score": 0.0,
+  "stopping_decision": "continue",
+  "usage_so_far": [
+    {
+      "label": "generate",
+      "input_tokens": 126,
+      "output_tokens": 60,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.2
+    },
+    {
+      "label": "evaluate",
+      "input_tokens": 121,
+      "output_tokens": 50,
+      "cache_creation_input_tokens": 200,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 1.3
+    }
+  ]
+}

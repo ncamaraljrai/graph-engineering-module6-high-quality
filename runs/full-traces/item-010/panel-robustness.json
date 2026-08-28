@@ -1,0 +1,12 @@
+{
+  "role": "robustness",
+  "full_evidence": [
+    {
+      "line": 6,
+      "category": "path_traversal",
+      "severity": "critical",
+      "message": "untrusted path may escape intended root"
+    }
+  ],
+  "role_filtered_findings": []
+}

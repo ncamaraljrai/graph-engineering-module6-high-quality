@@ -1,0 +1,109 @@
+{
+  "case_id": "item-014",
+  "mode": "gated",
+  "output": "{\"findings\": [{\"line\": 5, \"category\": \"authz_bypass\", \"severity\": \"critical\", \"rationale\": \"record is returned without authorization check\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 5,
+        "category": "authz_bypass",
+        "severity": "critical",
+        "rationale": "record is returned without authorization check"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.3062819999968269,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "documents.py",
+        "line_count": 5,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def get_document(db, current_user, document_id):"
+          },
+          {
+            "number": 2,
+            "text": "    doc = db.get(document_id)"
+          },
+          {
+            "number": 3,
+            "text": "    if doc is None:"
+          },
+          {
+            "number": 4,
+            "text": "        return None"
+          },
+          {
+            "number": 5,
+            "text": "    return doc"
+          }
+        ],
+        "source_sha256": "8b75990d66662e72111fac32ef2bfb5f65efa0b4e9d4e6797123881c10eb78d0"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "8b75990d66662e72111fac32ef2bfb5f65efa0b4e9d4e6797123881c10eb78d0",
+        "areas": [
+          {
+            "id": "area-security",
+            "kind": "security",
+            "cue_lines": [
+              1
+            ],
+            "rationale": "Static cues indicate security review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "8b75990d66662e72111fac32ef2bfb5f65efa0b4e9d4e6797123881c10eb78d0",
+        "reviewed_area_ids": [
+          "area-security"
+        ],
+        "findings": [
+          {
+            "line": 5,
+            "category": "authz_bypass",
+            "severity": "critical",
+            "rationale": "record is returned without authorization check",
+            "source_area": "security"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

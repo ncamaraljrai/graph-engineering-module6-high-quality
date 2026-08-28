@@ -1,0 +1,12 @@
+{
+  "role": "security",
+  "full_evidence": [
+    {
+      "line": 4,
+      "category": "non_atomic_check_set",
+      "severity": "high",
+      "message": "check-then-set is not atomic"
+    }
+  ],
+  "role_filtered_findings": []
+}

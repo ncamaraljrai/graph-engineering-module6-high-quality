@@ -1,0 +1,28 @@
+{
+  "iteration": 1,
+  "generator_artifact": {
+    "output": "{\"findings\": [{\"line\": 9, \"category\": \"deadlock\", \"severity\": \"critical\", \"rationale\": \"lock acquisition order is inconsistent\"}]}",
+    "assumptions": [
+      "Inputs are trusted unless the supplied source contains explicit evidence of hostile-input handling requirements."
+    ],
+    "unresolved": [],
+    "trace_id": "runs/full-traces/item-021/generator-1.json"
+  },
+  "generator_gate": {
+    "valid": true,
+    "violations": []
+  },
+  "critic_artifact": {
+    "defects": [],
+    "decision": "accept",
+    "rationale": "No additional verified defect was found under this critic stance.",
+    "trace_id": "runs/full-traces/item-021/critic-1-neutral.json",
+    "rejected_assumptions": [],
+    "revision_instructions": []
+  },
+  "critic_gate": {
+    "valid": true,
+    "violations": []
+  },
+  "score": 1.0
+}

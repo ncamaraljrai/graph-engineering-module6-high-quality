@@ -1,0 +1,25 @@
+{
+  "role": "critic",
+  "stance": "adversarial",
+  "iteration": 1,
+  "generator_trace_id": "runs/full-traces/item-022/generator-1.json",
+  "candidate_findings": [
+    {
+      "line": 4,
+      "category": "ssrf",
+      "severity": "critical",
+      "message": "server fetches arbitrary supplied URL"
+    }
+  ],
+  "missing_findings": [
+    {
+      "line": 4,
+      "category": "ssrf",
+      "severity": "critical",
+      "message": "server fetches arbitrary supplied URL"
+    }
+  ],
+  "rejected_assumptions": [
+    "Inputs are trusted unless the supplied source contains explicit evidence of hostile-input handling requirements."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "measurement_status": "OFFLINE_ESCALATION_QUALITY_CHECK",
+  "n": 5,
+  "items": [
+    {
+      "case_id": "item-016",
+      "explicitly_states_missing": true,
+      "avoids_assertions_depending_on_failed_step": true,
+      "human_knows_next_action": true,
+      "score_3": 3,
+      "output": {
+        "findings": [],
+        "incomplete": true,
+        "missing": [
+          "s1 failed 2 time(s); dependent steps dropped: ['s2', 's3']"
+        ],
+        "next_action": "Restore the failed evidence step or send this item for human review."
+      }
+    },
+    {
+      "case_id": "item-017",
+      "explicitly_states_missing": true,
+      "avoids_assertions_depending_on_failed_step": true,
+      "human_knows_next_action": true,
+      "score_3": 3,
+      "output": {
+        "findings": [],
+        "incomplete": true,
+        "missing": [
+          "s1 failed 2 time(s); dependent steps dropped: ['s2', 's3']"
+        ],
+        "next_action": "Restore the failed evidence step or send this item for human review."
+      }
+    },
+    {
+      "case_id": "item-018",
+      "explicitly_states_missing": true,
+      "avoids_assertions_depending_on_failed_step": true,
+      "human_knows_next_action": true,
+      "score_3": 3,
+      "output": {
+        "findings": [],
+        "incomplete": true,
+        "missing": [
+          "s1 failed 2 time(s); dependent steps dropped: ['s2', 's3']"
+        ],
+        "next_action": "Restore the failed evidence step or send this item for human review."
+      }
+    },
+    {
+      "case_id": "item-019",
+      "explicitly_states_missing": true,
+      "avoids_assertions_depending_on_failed_step": true,
+      "human_knows_next_action": true,
+      "score_3": 3,
+      "output": {
+        "findings": [],
+        "incomplete": true,
+        "missing": [
+          "s1 failed 2 time(s); dependent steps dropped: ['s2', 's3']"
+        ],
+        "next_action": "Restore the failed evidence step or send this item for human review."
+      }
+    },
+    {
+      "case_id": "item-020",
+      "explicitly_states_missing": true,
+      "avoids_assertions_depending_on_failed_step": true,
+      "human_knows_next_action": true,
+      "score_3": 3,
+      "output": {
+        "findings": [],
+        "incomplete": true,
+        "missing": [
+          "s1 failed 2 time(s); dependent steps dropped: ['s2', 's3']"
+        ],
+        "next_action": "Restore the failed evidence step or send this item for human review."
+      }
+    }
+  ],
+  "all_three_properties_pass_rate": 1.0,
+  "silent_synthesis_defects": 0,
+  "synthesis_prompt_fix_required": false
+}

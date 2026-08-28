@@ -1,0 +1,29 @@
+{
+  "measurement_status": "OFFLINE_TOOL_DEMO",
+  "case_id": "item-016",
+  "tool_call": {
+    "name": "run_linter",
+    "arguments": {
+      "profile": "all"
+    },
+    "result": {
+      "findings": [
+        {
+          "line": 5,
+          "category": "blocking_async",
+          "severity": "high",
+          "message": "blocking sleep stalls async event loop"
+        }
+      ],
+      "parse_error": null
+    },
+    "confirmation": {
+      "accepted": true,
+      "verdict": "accept",
+      "reason": "non-empty linter findings validated"
+    },
+    "latency_ms": 0.14564899993274594
+  },
+  "draft": "{\"findings\": [{\"line\": 5, \"category\": \"blocking_async\", \"severity\": \"high\", \"rationale\": \"blocking sleep stalls async event loop\"}]}",
+  "score": 1.0
+}

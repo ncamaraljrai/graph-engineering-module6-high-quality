@@ -1,0 +1,57 @@
+[
+  {
+    "threshold": 1,
+    "measurement_status": "OFFLINE_CONTROLLED_RETRY_SWEEP",
+    "mean_score": 0.2,
+    "actual_cost_usd": null,
+    "estimated_context_tokens": 18674,
+    "escalation_rate": 0.8,
+    "resolved_on_attempt_n": {
+      "1": 2
+    },
+    "mean_steps_executed": 2.4,
+    "mean_latency_ms": 1.2312996000218845
+  },
+  {
+    "threshold": 2,
+    "measurement_status": "OFFLINE_CONTROLLED_RETRY_SWEEP",
+    "mean_score": 0.5,
+    "actual_cost_usd": null,
+    "estimated_context_tokens": 34017,
+    "escalation_rate": 0.5,
+    "resolved_on_attempt_n": {
+      "2": 3,
+      "1": 2
+    },
+    "mean_steps_executed": 3.8,
+    "mean_latency_ms": 1.5503787000398006
+  },
+  {
+    "threshold": 3,
+    "measurement_status": "OFFLINE_CONTROLLED_RETRY_SWEEP",
+    "mean_score": 0.5,
+    "actual_cost_usd": null,
+    "estimated_context_tokens": 40713,
+    "escalation_rate": 0.5,
+    "resolved_on_attempt_n": {
+      "2": 3,
+      "1": 2
+    },
+    "mean_steps_executed": 4.3,
+    "mean_latency_ms": 1.8798295999658876
+  },
+  {
+    "threshold": 5,
+    "measurement_status": "OFFLINE_CONTROLLED_RETRY_SWEEP",
+    "mean_score": 0.5,
+    "actual_cost_usd": null,
+    "estimated_context_tokens": 55462,
+    "escalation_rate": 0.5,
+    "resolved_on_attempt_n": {
+      "2": 3,
+      "1": 2
+    },
+    "mean_steps_executed": 5.3,
+    "mean_latency_ms": 2.15435979994254
+  }
+]

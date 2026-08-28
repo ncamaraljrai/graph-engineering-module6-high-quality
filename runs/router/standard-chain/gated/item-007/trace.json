@@ -1,0 +1,105 @@
+{
+  "case_id": "item-007",
+  "mode": "gated",
+  "output": "{\"findings\": [{\"line\": 1, \"category\": \"hardcoded_secret\", \"severity\": \"critical\", \"rationale\": \"credential-like value embedded in source\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 1,
+        "category": "hardcoded_secret",
+        "severity": "critical",
+        "rationale": "credential-like value embedded in source"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.24982700006148661,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "config.py",
+        "line_count": 4,
+        "lines": [
+          {
+            "number": 1,
+            "text": "API_TOKEN = \"prod-secret-123\""
+          },
+          {
+            "number": 2,
+            "text": ""
+          },
+          {
+            "number": 3,
+            "text": "def headers():"
+          },
+          {
+            "number": 4,
+            "text": "    return {\"Authorization\": f\"Bearer {API_TOKEN}\"}"
+          }
+        ],
+        "source_sha256": "291008bf94142b8cf2d7de92a1de0e56f5e64edec3a14a7d284aeb957ca40a61"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "291008bf94142b8cf2d7de92a1de0e56f5e64edec3a14a7d284aeb957ca40a61",
+        "areas": [
+          {
+            "id": "area-security",
+            "kind": "security",
+            "cue_lines": [
+              1
+            ],
+            "rationale": "Static cues indicate security review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "291008bf94142b8cf2d7de92a1de0e56f5e64edec3a14a7d284aeb957ca40a61",
+        "reviewed_area_ids": [
+          "area-security"
+        ],
+        "findings": [
+          {
+            "line": 1,
+            "category": "hardcoded_secret",
+            "severity": "critical",
+            "rationale": "credential-like value embedded in source",
+            "source_area": "security"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

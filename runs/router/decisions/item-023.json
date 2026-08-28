@@ -1,0 +1,15 @@
+{
+  "case_id": "item-023",
+  "raw": {
+    "route": "standard",
+    "confidence": 0.91,
+    "rationale": "Security cue requires the gated standard path."
+  },
+  "executed": {
+    "route": "standard",
+    "confidence": 0.91,
+    "rationale": "Security cue requires the gated standard path."
+  },
+  "score": 1.0,
+  "relative_cost": 3.0
+}

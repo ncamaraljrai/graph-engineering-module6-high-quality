@@ -1,0 +1,108 @@
+{
+  "case_id": "item-024",
+  "mode": "ungated",
+  "output": "{\"findings\": []}",
+  "ranked": {
+    "findings": [],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": true,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.4363289999673725,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "idempotency.py",
+        "line_count": 8,
+        "lines": [
+          {
+            "number": 1,
+            "text": "seen = set()"
+          },
+          {
+            "number": 2,
+            "text": ""
+          },
+          {
+            "number": 3,
+            "text": "def process(key, work):"
+          },
+          {
+            "number": 4,
+            "text": "    if key in seen:"
+          },
+          {
+            "number": 5,
+            "text": "        return \"duplicate\""
+          },
+          {
+            "number": 6,
+            "text": "    result = work()"
+          },
+          {
+            "number": 7,
+            "text": "    seen.add(key)"
+          },
+          {
+            "number": 8,
+            "text": "    return result"
+          }
+        ],
+        "source_sha256": "814f861c68c9872bf751085f85a81bbbc2f0effc010f7c3095883eec09518179"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "814f861c68c9872bf751085f85a81bbbc2f0effc010f7c3095883eec09518179",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              1
+            ],
+            "rationale": "Controlled plausible-but-incomplete risk classification."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": false,
+        "violations": [
+          "semantic: source has robustness cues at lines [4] but route omitted robustness"
+        ],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "814f861c68c9872bf751085f85a81bbbc2f0effc010f7c3095883eec09518179",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

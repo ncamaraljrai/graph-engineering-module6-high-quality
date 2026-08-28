@@ -1,0 +1,12 @@
+{
+  "role": "robustness",
+  "full_evidence": [
+    {
+      "line": 2,
+      "category": "index_error",
+      "severity": "high",
+      "message": "loop bound can index one past the intended range"
+    }
+  ],
+  "role_filtered_findings": []
+}

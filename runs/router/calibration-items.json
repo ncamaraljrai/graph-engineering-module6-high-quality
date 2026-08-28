@@ -1,0 +1,162 @@
+[
+  {
+    "case_id": "item-001",
+    "raw_decision": {
+      "route": "simple",
+      "confidence": 0.9,
+      "rationale": "Small local defect surface with no specialist cue."
+    },
+    "executed_decision": {
+      "route": "simple",
+      "confidence": 0.9,
+      "rationale": "Small local defect surface with no specialist cue."
+    },
+    "correct_route": "simple",
+    "routing_correct": true,
+    "error_type": "correct"
+  },
+  {
+    "case_id": "item-005",
+    "raw_decision": {
+      "route": "standard",
+      "confidence": 0.91,
+      "rationale": "Security cue requires the gated standard path."
+    },
+    "executed_decision": {
+      "route": "standard",
+      "confidence": 0.91,
+      "rationale": "Security cue requires the gated standard path."
+    },
+    "correct_route": "standard",
+    "routing_correct": true,
+    "error_type": "correct"
+  },
+  {
+    "case_id": "item-009",
+    "raw_decision": {
+      "route": "standard",
+      "confidence": 0.76,
+      "rationale": "General defect signal is present but route confidence is low."
+    },
+    "executed_decision": {
+      "route": "other",
+      "confidence": 0.76,
+      "rationale": "General defect signal is present but route confidence is low. Confidence 0.76 is below the 0.80 threshold; use explicit fallback."
+    },
+    "correct_route": "simple",
+    "routing_correct": false,
+    "error_type": "over_routing"
+  },
+  {
+    "case_id": "item-010",
+    "raw_decision": {
+      "route": "standard",
+      "confidence": 0.91,
+      "rationale": "Security cue requires the gated standard path."
+    },
+    "executed_decision": {
+      "route": "standard",
+      "confidence": 0.91,
+      "rationale": "Security cue requires the gated standard path."
+    },
+    "correct_route": "standard",
+    "routing_correct": true,
+    "error_type": "correct"
+  },
+  {
+    "case_id": "item-014",
+    "raw_decision": {
+      "route": "standard",
+      "confidence": 0.91,
+      "rationale": "Security cue requires the gated standard path."
+    },
+    "executed_decision": {
+      "route": "standard",
+      "confidence": 0.91,
+      "rationale": "Security cue requires the gated standard path."
+    },
+    "correct_route": "standard",
+    "routing_correct": true,
+    "error_type": "correct"
+  },
+  {
+    "case_id": "item-016",
+    "raw_decision": {
+      "route": "standard",
+      "confidence": 0.76,
+      "rationale": "General defect signal is present but route confidence is low."
+    },
+    "executed_decision": {
+      "route": "other",
+      "confidence": 0.76,
+      "rationale": "General defect signal is present but route confidence is low. Confidence 0.76 is below the 0.80 threshold; use explicit fallback."
+    },
+    "correct_route": "simple",
+    "routing_correct": false,
+    "error_type": "over_routing"
+  },
+  {
+    "case_id": "item-019",
+    "raw_decision": {
+      "route": "standard",
+      "confidence": 0.91,
+      "rationale": "Security cue requires the gated standard path."
+    },
+    "executed_decision": {
+      "route": "standard",
+      "confidence": 0.91,
+      "rationale": "Security cue requires the gated standard path."
+    },
+    "correct_route": "standard",
+    "routing_correct": true,
+    "error_type": "correct"
+  },
+  {
+    "case_id": "item-021",
+    "raw_decision": {
+      "route": "complex",
+      "confidence": 0.94,
+      "rationale": "Cross-step concurrency/control-flow cue needs the panel."
+    },
+    "executed_decision": {
+      "route": "complex",
+      "confidence": 0.94,
+      "rationale": "Cross-step concurrency/control-flow cue needs the panel."
+    },
+    "correct_route": "complex",
+    "routing_correct": true,
+    "error_type": "correct"
+  },
+  {
+    "case_id": "item-022",
+    "raw_decision": {
+      "route": "standard",
+      "confidence": 0.91,
+      "rationale": "Security cue requires the gated standard path."
+    },
+    "executed_decision": {
+      "route": "standard",
+      "confidence": 0.91,
+      "rationale": "Security cue requires the gated standard path."
+    },
+    "correct_route": "standard",
+    "routing_correct": true,
+    "error_type": "correct"
+  },
+  {
+    "case_id": "item-025",
+    "raw_decision": {
+      "route": "complex",
+      "confidence": 0.94,
+      "rationale": "Cross-step concurrency/control-flow cue needs the panel."
+    },
+    "executed_decision": {
+      "route": "complex",
+      "confidence": 0.94,
+      "rationale": "Cross-step concurrency/control-flow cue needs the panel."
+    },
+    "correct_route": "complex",
+    "routing_correct": true,
+    "error_type": "correct"
+  }
+]

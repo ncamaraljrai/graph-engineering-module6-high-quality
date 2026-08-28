@@ -1,0 +1,12 @@
+{
+  "role": "correctness",
+  "full_evidence": [
+    {
+      "line": 2,
+      "category": "sql_injection",
+      "severity": "critical",
+      "message": "SQL query interpolates input"
+    }
+  ],
+  "role_filtered_findings": []
+}

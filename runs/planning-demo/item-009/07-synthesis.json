@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 6, \"category\": \"race_condition\", \"severity\": \"high\", \"rationale\": \"shared read-modify-write is unsynchronized\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

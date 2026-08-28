@@ -1,0 +1,25 @@
+{
+  "role": "generator",
+  "iteration": 2,
+  "received_defects": [
+    {
+      "location": "line 5",
+      "observation": "Missing verified authz_bypass defect: record is returned without authorization check.",
+      "rubric_criterion": "RQ6",
+      "severity": "blocking"
+    }
+  ],
+  "received_revision_instructions": [
+    "Add only the verified missing findings; preserve existing supported findings."
+  ],
+  "revised_output": {
+    "findings": [
+      {
+        "line": 5,
+        "category": "authz_bypass",
+        "severity": "critical",
+        "rationale": "record is returned without authorization check"
+      }
+    ]
+  }
+}

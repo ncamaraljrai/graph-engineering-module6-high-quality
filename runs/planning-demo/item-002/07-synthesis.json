@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 1, \"category\": \"mutable_default\", \"severity\": \"medium\", \"rationale\": \"mutable default argument persists across calls\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

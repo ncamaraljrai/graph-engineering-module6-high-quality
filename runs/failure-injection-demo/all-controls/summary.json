@@ -1,0 +1,10 @@
+{
+  "run": "all-controls",
+  "mean_score": 1.0,
+  "sat_at_1_rate": 0.6,
+  "mean_iters": 1.4,
+  "non_mono_rate": 0.0,
+  "mean_best_minus_final_gap": 0.0,
+  "cost_usd": 0.0,
+  "measurement_status": "SIMULATED_DEMO"
+}

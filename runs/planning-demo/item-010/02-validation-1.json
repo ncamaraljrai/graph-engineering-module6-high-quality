@@ -1,0 +1,6 @@
+{
+  "valid": false,
+  "violations": [
+    "dangling_dependency: step s2 depends on undefined step missing-step"
+  ]
+}

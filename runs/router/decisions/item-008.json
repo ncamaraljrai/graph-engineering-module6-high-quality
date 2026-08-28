@@ -1,0 +1,15 @@
+{
+  "case_id": "item-008",
+  "raw": {
+    "route": "simple",
+    "confidence": 0.9,
+    "rationale": "Small local defect surface with no specialist cue."
+  },
+  "executed": {
+    "route": "simple",
+    "confidence": 0.9,
+    "rationale": "Small local defect surface with no specialist cue."
+  },
+  "score": 1.0,
+  "relative_cost": 1.0
+}

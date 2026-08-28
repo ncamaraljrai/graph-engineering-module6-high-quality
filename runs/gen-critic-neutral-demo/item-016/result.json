@@ -1,0 +1,15 @@
+{
+  "case_id": "item-016",
+  "best_output": "{\"findings\": [{\"line\": 5, \"category\": \"blocking_async\", \"severity\": \"high\", \"rationale\": \"blocking sleep stalls async event loop\"}]}",
+  "best_score": 1.0,
+  "best_iteration": 1,
+  "iterations": 1,
+  "accept_at_1": true,
+  "blocking_defects_found": 0,
+  "assumptions_declared": 1,
+  "assumptions_rejected": 0,
+  "gate_failure_rate": 0.0,
+  "scores": [
+    1.0
+  ]
+}

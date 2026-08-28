@@ -1,0 +1,17 @@
+{
+  "bounded_artifacts": {
+    "top_level_input_tokens_est": 4662,
+    "seed_survived": true
+  },
+  "hierarchical_synthesis": {
+    "top_level_input_tokens_est": 199,
+    "seed_survived": true,
+    "group_count": 5
+  },
+  "shared_store": {
+    "top_level_input_tokens_est": 94,
+    "seed_survived": true,
+    "real_finding_survived": true,
+    "store_path": "runs/shared-store/findings.jsonl"
+  }
+}

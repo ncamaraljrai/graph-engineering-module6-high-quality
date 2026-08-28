@@ -1,0 +1,121 @@
+{
+  "case_id": "item-021",
+  "mode": "ungated",
+  "output": "{\"findings\": []}",
+  "ranked": {
+    "findings": [],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.5840920000537153,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "locks.py",
+        "line_count": 11,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def transfer(a, b):"
+          },
+          {
+            "number": 2,
+            "text": "    with a.lock:"
+          },
+          {
+            "number": 3,
+            "text": "        with b.lock:"
+          },
+          {
+            "number": 4,
+            "text": "            a.balance -= 1"
+          },
+          {
+            "number": 5,
+            "text": "            b.balance += 1"
+          },
+          {
+            "number": 6,
+            "text": ""
+          },
+          {
+            "number": 7,
+            "text": "def reverse_transfer(a, b):"
+          },
+          {
+            "number": 8,
+            "text": "    with b.lock:"
+          },
+          {
+            "number": 9,
+            "text": "        with a.lock:"
+          },
+          {
+            "number": 10,
+            "text": "            b.balance -= 1"
+          },
+          {
+            "number": 11,
+            "text": "            a.balance += 1"
+          }
+        ],
+        "source_sha256": "9f9e248df6eb284e7e1022127b1ad2de1cd43ff76c03bae6ec2e3d5dbcac03a2"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "9f9e248df6eb284e7e1022127b1ad2de1cd43ff76c03bae6ec2e3d5dbcac03a2",
+        "areas": [
+          {
+            "id": "area-robustness",
+            "kind": "robustness",
+            "cue_lines": [
+              2,
+              3,
+              8,
+              9
+            ],
+            "rationale": "Static cues indicate robustness review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "9f9e248df6eb284e7e1022127b1ad2de1cd43ff76c03bae6ec2e3d5dbcac03a2",
+        "reviewed_area_ids": [
+          "area-robustness"
+        ],
+        "findings": [],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

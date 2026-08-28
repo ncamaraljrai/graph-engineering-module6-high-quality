@@ -1,0 +1,12 @@
+{
+  "role": "security",
+  "full_evidence": [
+    {
+      "line": 2,
+      "category": "unbounded_retry",
+      "severity": "high",
+      "message": "retry loop has no bound/backoff"
+    }
+  ],
+  "role_filtered_findings": []
+}

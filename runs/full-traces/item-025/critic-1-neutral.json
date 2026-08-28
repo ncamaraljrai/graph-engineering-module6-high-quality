@@ -1,0 +1,16 @@
+{
+  "role": "critic",
+  "stance": "neutral",
+  "iteration": 1,
+  "generator_trace_id": "runs/full-traces/item-025/generator-1.json",
+  "candidate_findings": [
+    {
+      "line": 7,
+      "category": "pagination_loss",
+      "severity": "high",
+      "message": "final short page is discarded before append"
+    }
+  ],
+  "missing_findings": [],
+  "rejected_assumptions": []
+}

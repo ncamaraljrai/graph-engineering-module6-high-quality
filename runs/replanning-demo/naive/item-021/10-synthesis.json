@@ -1,0 +1,6 @@
+{
+  "output": "{\"findings\": [{\"line\": 9, \"category\": \"deadlock\", \"severity\": \"critical\", \"rationale\": \"lock acquisition order is inconsistent\"}]}",
+  "missing": [],
+  "explicitly_partial": false,
+  "remaining_task_budget": 24000
+}

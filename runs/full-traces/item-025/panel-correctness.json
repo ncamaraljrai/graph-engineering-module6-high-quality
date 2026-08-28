@@ -1,0 +1,12 @@
+{
+  "role": "correctness",
+  "full_evidence": [
+    {
+      "line": 7,
+      "category": "pagination_loss",
+      "severity": "high",
+      "message": "final short page is discarded before append"
+    }
+  ],
+  "role_filtered_findings": []
+}

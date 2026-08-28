@@ -1,0 +1,110 @@
+{
+  "case_id": "item-015",
+  "mode": "ungated",
+  "output": "{\"findings\": [{\"line\": 4, \"category\": \"n_plus_one\", \"severity\": \"medium\", \"rationale\": \"query executed inside loop\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 4,
+        "category": "n_plus_one",
+        "severity": "medium",
+        "rationale": "query executed inside loop"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.3476349999118611,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "orders_view.py",
+        "line_count": 5,
+        "lines": [
+          {
+            "number": 1,
+            "text": "def list_orders(db, customer_ids):"
+          },
+          {
+            "number": 2,
+            "text": "    result = []"
+          },
+          {
+            "number": 3,
+            "text": "    for customer_id in customer_ids:"
+          },
+          {
+            "number": 4,
+            "text": "        result.append(db.query_orders(customer_id))"
+          },
+          {
+            "number": 5,
+            "text": "    return result"
+          }
+        ],
+        "source_sha256": "629b8a672559abdbce0e9d20587bababd2178c223d060a3ee9635c98ea1993de"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "629b8a672559abdbce0e9d20587bababd2178c223d060a3ee9635c98ea1993de",
+        "areas": [
+          {
+            "id": "area-correctness",
+            "kind": "correctness",
+            "cue_lines": [
+              2,
+              4
+            ],
+            "rationale": "Static cues indicate correctness review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "629b8a672559abdbce0e9d20587bababd2178c223d060a3ee9635c98ea1993de",
+        "reviewed_area_ids": [
+          "area-correctness"
+        ],
+        "findings": [
+          {
+            "line": 4,
+            "category": "n_plus_one",
+            "severity": "medium",
+            "rationale": "query executed inside loop",
+            "source_area": "robustness"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

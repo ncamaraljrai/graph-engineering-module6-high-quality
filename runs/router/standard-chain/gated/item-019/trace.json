@@ -1,0 +1,105 @@
+{
+  "case_id": "item-019",
+  "mode": "gated",
+  "output": "{\"findings\": [{\"line\": 4, \"category\": \"tls_verification_disabled\", \"severity\": \"high\", \"rationale\": \"TLS verification disabled\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 4,
+        "category": "tls_verification_disabled",
+        "severity": "high",
+        "rationale": "TLS verification disabled"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.2637579999600348,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "http_client.py",
+        "line_count": 4,
+        "lines": [
+          {
+            "number": 1,
+            "text": "import requests"
+          },
+          {
+            "number": 2,
+            "text": ""
+          },
+          {
+            "number": 3,
+            "text": "def fetch(url):"
+          },
+          {
+            "number": 4,
+            "text": "    return requests.get(url, verify=False, timeout=5).text"
+          }
+        ],
+        "source_sha256": "0e2c9ac6676c176138193b469448f42a1f31b06e447c80e9dac23eca9ec4667f"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "0e2c9ac6676c176138193b469448f42a1f31b06e447c80e9dac23eca9ec4667f",
+        "areas": [
+          {
+            "id": "area-security",
+            "kind": "security",
+            "cue_lines": [
+              4
+            ],
+            "rationale": "Static cues indicate security review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "0e2c9ac6676c176138193b469448f42a1f31b06e447c80e9dac23eca9ec4667f",
+        "reviewed_area_ids": [
+          "area-security"
+        ],
+        "findings": [
+          {
+            "line": 4,
+            "category": "tls_verification_disabled",
+            "severity": "high",
+            "rationale": "TLS verification disabled",
+            "source_area": "security"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

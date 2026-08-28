@@ -1,0 +1,19 @@
+{
+  "role": "correctness",
+  "full_evidence": [
+    {
+      "line": 4,
+      "category": "n_plus_one",
+      "severity": "medium",
+      "message": "query executed inside loop"
+    }
+  ],
+  "role_filtered_findings": [
+    {
+      "line": 4,
+      "category": "n_plus_one",
+      "severity": "medium",
+      "message": "query executed inside loop"
+    }
+  ]
+}

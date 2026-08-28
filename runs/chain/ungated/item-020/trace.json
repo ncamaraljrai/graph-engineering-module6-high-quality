@@ -1,0 +1,113 @@
+{
+  "case_id": "item-020",
+  "mode": "ungated",
+  "output": "{\"findings\": [{\"line\": 5, \"category\": \"toctou\", \"severity\": \"high\", \"rationale\": \"check and use are separate operations\"}]}",
+  "ranked": {
+    "findings": [
+      {
+        "line": 5,
+        "category": "toctou",
+        "severity": "high",
+        "rationale": "check and use are separate operations"
+      }
+    ],
+    "status": "complete",
+    "confidence_label": "high",
+    "missing": []
+  },
+  "gate_would_fire": false,
+  "fallbacks": 0,
+  "explicit_failed": false,
+  "confident_output": true,
+  "latency_ms": 0.37824100002126215,
+  "trace": [
+    {
+      "stage": "parse_source",
+      "output": {
+        "file_name": "safe_write.py",
+        "line_count": 6,
+        "lines": [
+          {
+            "number": 1,
+            "text": "from pathlib import Path"
+          },
+          {
+            "number": 2,
+            "text": ""
+          },
+          {
+            "number": 3,
+            "text": "def create_once(path, data):"
+          },
+          {
+            "number": 4,
+            "text": "    p = Path(path)"
+          },
+          {
+            "number": 5,
+            "text": "    if not p.exists():"
+          },
+          {
+            "number": 6,
+            "text": "        p.write_text(data)"
+          }
+        ],
+        "source_sha256": "e24262583c28a3302ab8ea4fa9c49854000c2ff08cfb6a8207569c16210aa36c"
+      },
+      "gate": {
+        "gate": "parse_to_risk",
+        "passed": true,
+        "violations": [],
+        "fallback": "retry_parse_with_specific_complaint"
+      }
+    },
+    {
+      "stage": "identify_risk_areas",
+      "output": {
+        "source_sha256": "e24262583c28a3302ab8ea4fa9c49854000c2ff08cfb6a8207569c16210aa36c",
+        "areas": [
+          {
+            "id": "area-robustness",
+            "kind": "robustness",
+            "cue_lines": [
+              5
+            ],
+            "rationale": "Static cues indicate robustness review is relevant."
+          }
+        ]
+      },
+      "gate": {
+        "gate": "risk_to_review",
+        "passed": true,
+        "violations": [],
+        "fallback": "escalate_to_broad_all_profile"
+      }
+    },
+    {
+      "stage": "review_areas",
+      "output": {
+        "source_sha256": "e24262583c28a3302ab8ea4fa9c49854000c2ff08cfb6a8207569c16210aa36c",
+        "reviewed_area_ids": [
+          "area-robustness"
+        ],
+        "findings": [
+          {
+            "line": 5,
+            "category": "toctou",
+            "severity": "high",
+            "rationale": "check and use are separate operations",
+            "source_area": "robustness"
+          }
+        ],
+        "status": "complete",
+        "note": "Standard fixed chain; complex decomposition categories route elsewhere."
+      },
+      "gate": {
+        "gate": "review_to_rank",
+        "passed": true,
+        "violations": [],
+        "fallback": "degrade_explicitly_or_fail"
+      }
+    }
+  ]
+}

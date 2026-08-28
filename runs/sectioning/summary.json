@@ -1,0 +1,16 @@
+{
+  "measurement_status": "OFFLINE_CONTROLLED_IO_LATENCY_SECTIONING",
+  "warning": "A 6ms per-worker controlled I/O wait is used because local deterministic review functions are otherwise too fast to demonstrate remote-call parallelism. Token figures are serialized artifact estimates.",
+  "sequential": {
+    "mean_wall_clock_ms": 20.477983000018867,
+    "p95_latency_ms": 22.643844000072022,
+    "estimated_tokens_total": 5515,
+    "mean_score": 1.0
+  },
+  "sectioned": {
+    "mean_wall_clock_ms": 8.708440519985743,
+    "p95_latency_ms": 10.380372999975407,
+    "estimated_tokens_total": 5515,
+    "mean_score": 1.0
+  }
+}

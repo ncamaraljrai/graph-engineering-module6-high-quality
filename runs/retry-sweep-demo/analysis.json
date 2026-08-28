@@ -1,0 +1,22 @@
+{
+  "persistent_items": [
+    "item-016",
+    "item-017",
+    "item-018",
+    "item-019",
+    "item-020"
+  ],
+  "transient_items_recover_on_attempt_2": [
+    "item-021",
+    "item-022",
+    "item-023"
+  ],
+  "no_failure_items": [
+    "item-024",
+    "item-025"
+  ],
+  "fraction_eventual_successes_on_attempt_3_or_later": 0.0,
+  "threshold_1_items_escalated_that_one_retry_would_fix": 3,
+  "recommended_threshold": 2,
+  "justification": "All eventual successes occurred by attempt 2. Threshold 1 loses 3 transiently failing items; thresholds 3 and 5 do not increase score but spend more work on persistent failures."
+}
